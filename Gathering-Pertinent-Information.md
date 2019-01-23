@@ -1,3 +1,3 @@
 # Gathering Pertinent Information
 
-Informatiion regarding their need statement!
+Information regarding their need statement!
