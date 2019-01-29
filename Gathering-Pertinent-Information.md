@@ -1,3 +1,27 @@
 # Gathering Pertinent Information
 
-Information regarding their need statement!
+## Introduction
+In this world of nearly unlimited technology that is leading to a life that is so fast that we as humans can barely keep up with.Due to this there are many cases of anxiety, distress, depression. These mental diseases are becoming so common these days that every individual living in an urban area has undergone atleast one of these diseases once in their lifetime.
+
+When considering 1800, in only 200 years, the world’s urban population has grown from 2 percent to nearly 50 percent of all people. The most striking examples of the urbanization of the world are the megacities of 10 million or more people. In 1975 only four megacities existed, in 2000 there were 18. And by 2015 the UN estimates that there will be 22.5 Much of the future growth, however, will not be in these huge agglomerations, but in the small to medium-size cities around the world. Considering this drastic change that is happening in such insane rates, humans are literally on the verge of losing their minds. Hence there is a dire need for inventions that not only will relieve stress in individuals all around the world but also will strengthen their mental ability.
+
+![Stress pic](https://thumbs-prod.si-cdn.com/2tgS7DS-nibt7QIVjjP6a81H8VE=/800x600/filters:no_upscale():focal(652x167:653x168)/https://public-media.si-cdn.com/filer/ee/bc/eebc7565-839b-4a17-82ab-5f20a1bbf73f/h8cd2ygg-1501513898.jpg)
+Image that best defines what stress could look like, Fig.01[1]
+
+## Existing solutions
+* Fidget Cube
+* Nu Calm
+* Fidget spinner
+
+![Fidget spinner](https://ae01.alicdn.com/kf/HTB1ZPS5PVXXXXXVXFXXq6xXFXXXf/6-Colors-Tri-font-b-Spinner-b-font-Fidget-Toy-Plastic-EDC-font-b-Hand-b.jpg)
+Image of a Fidget spinner, Fig.02[2]
+
+## DIY Projects
+
+
+## Websites related to our project
+* 
+
+## Reference
+* 1.Stress Pic:- https://www.smithsonianmag.com/science-nature/what-happens-your-body-when-youre-stressed-180964357/
+* 2.Fidget spnner:- http://www.dealofthedaytips.com/products/6-colors-tri-spinner-fidget-toy-plastic-edc-hand-spinner-for-autism-and-adhd-anxiety-stress-relief-focus-toys-kids-gift/
