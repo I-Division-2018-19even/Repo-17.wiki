@@ -15,15 +15,22 @@ Image that best defines what stress could look like, Fig.01[1]
 * Finger Stretcher Resistance Bands
 
 ![Fidget spinner](https://ae01.alicdn.com/kf/HTB1ZPS5PVXXXXXVXFXXq6xXFXXXf/6-Colors-Tri-font-b-Spinner-b-font-Fidget-Toy-Plastic-EDC-font-b-Hand-b.jpg)
+
 Image of a Fidget spinner, Fig.02[2]
 
+video to release stress: https://www.youtube.com/watch?v=8ZmtW8J8UR0
+
 ## DIY Project
-1. “Leave Me Alone Box” built by Michael Seedman. Flip its switch on, and an arm reaches out of a door to turn the switch back off. To paraphrase The Terminator, that’s what it does, that’s all it does, and it will not stop until its circuit is dead.    
+1. **“Leave Me Alone Box”** built by Michael Seedman. Flip its switch on, and an arm reaches out of a door to turn the switch back off. To paraphrase The Terminator, that’s what it does, that’s all it does, and it will not stop until its circuit is dead.    
 https://makezine.com/projects/the-most-useless-machine/
 
-2. "New Useless Machine Does The Twist" The useless part of the machine is the lifting mechanism – a servo turns a pulley, which uses a magnet on a rope to lift the vase. Upon reaching a certain point, the vase drops, and the magnet is once again lowered to lift it back up again.
+2. **"New Useless Machine Does The Twist"** The useless part of the machine is the lifting mechanism – a servo turns a pulley, which uses a magnet on a rope to lift the vase. Upon reaching a certain point, the vase drops, and the magnet is once again lowered to lift it back up again.
 
    https://hackaday.com/tag/useless-machine/
+
+3.**"head banging bot against keyboard"** built by Swedish inventor Simone Giertz.The machine feels that internet is the worst source to use,so it disturbs the user by contradicting with internet.
+
+https://www.theguardian.com/technology/2016/mar/17/youtube-queen-robots-simone-giertz-inventor
 
 
 ## Websites related to our project
@@ -36,6 +43,12 @@ https://makezine.com/projects/the-most-useless-machine/
 *4. https://www.amazon.com/Spikenzielabs-The-Useless-Machine-Kit/dp/B00OCXJMS2
 
 *5. https://spy.com/2018/odds-ends/miscellaneous/fidget-spinner-alternatives-stress-relief-96872/
+
+*6. https://www.youtube.com/
+
+*7. https://www.wikipidea.org/
+
+*8.http://webtoptenz.com/top-10-tech-news-website/
  
 
 ## Reference
