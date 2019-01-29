@@ -16,8 +16,8 @@ Image that best defines what stress could look like, Fig.01[1]
 ![Fidget spinner](https://ae01.alicdn.com/kf/HTB1ZPS5PVXXXXXVXFXXq6xXFXXXf/6-Colors-Tri-font-b-Spinner-b-font-Fidget-Toy-Plastic-EDC-font-b-Hand-b.jpg)
 Image of a Fidget spinner, Fig.02[2]
 
-## DIY Projects
-
+## DIY Project
+1. “Leave Me Alone Box” built by Michael Seedman. Flip its switch on, and an arm reaches out of a door to turn the switch back off. To paraphrase The Terminator, that’s what it does, that’s all it does, and it will not stop until its circuit is dead.    https://makezine.com/projects/the-most-useless-machine/
 
 ## Websites related to our project
 * 
