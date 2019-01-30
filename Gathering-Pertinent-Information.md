@@ -44,11 +44,7 @@ https://www.theguardian.com/technology/2016/mar/17/youtube-queen-robots-simone-g
 
 *5. https://spy.com/2018/odds-ends/miscellaneous/fidget-spinner-alternatives-stress-relief-96872/
 
-*6. https://www.youtube.com/
-
-*7. https://www.wikipidea.org/
-
-*8.http://webtoptenz.com/top-10-tech-news-website/
+*6.http://webtoptenz.com/top-10-tech-news-website/
  
 
 ## Reference
