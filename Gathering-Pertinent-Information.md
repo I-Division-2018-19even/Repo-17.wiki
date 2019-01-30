@@ -28,7 +28,7 @@ https://makezine.com/projects/the-most-useless-machine/
 
    https://hackaday.com/tag/useless-machine/
 
-3.**"head banging bot against keyboard"** built by Swedish inventor Simone Giertz.The machine feels that internet is the worst source to use,so it disturbs the user by contradicting with internet.
+3.**"Head banging bot against keyboard"** built by Swedish inventor Simone Giertz.The machine feels that internet is the worst source to use,so it disturbs the user by contradicting with internet.
 
 https://www.theguardian.com/technology/2016/mar/17/youtube-queen-robots-simone-giertz-inventor
 
