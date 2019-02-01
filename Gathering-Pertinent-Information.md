@@ -105,6 +105,33 @@ Sl No.|Components|Working Principle|Links
 11|Stepper Motor Driver|Provides the necessary current and voltage to a Stepper Motor so that it has a smooth operation.|https://www.electronicshub.org/stepper-motor-driver-circuit/
 12|7805 IC|A voltage regulator IC maintains the output voltage at a constant value|https://electronicsforu.com/resources/learn-electronics/7805-ic-voltage-regulator
 13|Resistor Box|Control the specific value of current to flow through the circuit.|https://circuitglobe.com/resistance-box.html
+
+## Direct Available Solutions
+1. Massage Chair :- A robotic massage chair contains internal electronic motors and gears designed to massage the person sitting in them. Most robotic massage chairs have some form of controller to vary the type, location, or intensity of massage.
+![Massage chair](https://cdn.shopify.com/s/files/1/1549/1893/products/i7_Black_Small.png?v=1514766873)
+
+Picture of a real life Massage chair[7]
+
+2.Hypnocube Animated LED Cube:- Hypnocube is a great gadget to kick off this gallery. It's a fairly sizable cube with LED lights arranged neatly inside that turn on/off in varying patterns and in varying colors.
+
+![Hypnocube](http://www.realcoolgadgets.com/wp-content/uploads/2014/06/4x4x4-led-cube.jpg)
+Image of a Hypnocube in action[8]
+
+3.Ergo Chair:- The Ergo Chair is a simple yet ingenious chair that allows the body to sit up correctly.
+
+![Ergo](https://www.theergochair.com/image/cache/data/products/the-ergo-chair-pearl-white-600x600.jpg)
+Image of Ergo Cube[9]
+
+4.White Noise Machine:- White noise machine produces white noise which can help drown out your surroundings.
+
+![WNM](https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ivffuGXYA8X0/v1/1000x-1.jpg)
+Image of a White noise machine[10]
+
+5.Hibery String Ball:- A Spongy Ball that has various strings attached that helps relieve stress.
+
+![HIB](https://images-na.ssl-images-amazon.com/images/I/51CLiPZNXvL.jpg)
+
+Image of a Hibery String Ball[11]
  
 
 ## Reference
