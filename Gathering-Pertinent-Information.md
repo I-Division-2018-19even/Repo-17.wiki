@@ -115,6 +115,7 @@ Picture of a real life Massage chair[7]
 2.Hypnocube Animated LED Cube:- Hypnocube is a great gadget to kick off this gallery. It's a fairly sizable cube with LED lights arranged neatly inside that turn on/off in varying patterns and in varying colors.
 
 ![Hypnocube](http://www.realcoolgadgets.com/wp-content/uploads/2014/06/4x4x4-led-cube.jpg)
+
 Image of a Hypnocube in action[8]
 
 3.Ergo Chair:- The Ergo Chair is a simple yet ingenious chair that allows the body to sit up correctly.
