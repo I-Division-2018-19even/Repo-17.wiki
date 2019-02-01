@@ -29,7 +29,7 @@ https://makezine.com/projects/the-most-useless-machine/
 
    ![](https://hackadaycom.files.wordpress.com/2017/06/twisty-vase-automation-with-adafruit-circuit-playground-pdvpux7nefimkv-shot0001_featured.png?w=646)
 
-   Fig-Vladimir with Twisty Vase Automation with Adafruit Circuit Playground
+                Fig-Vladimir with Twisty Vase Automation with Adafruit Circuit Playground
 
    https://hackaday.com/tag/useless-machine/
 
@@ -37,7 +37,11 @@ https://makezine.com/projects/the-most-useless-machine/
 
     https://www.theguardian.com/technology/2016/mar/17/youtube-queen-robots-simone-giertz-inventor
 
-4. **"Catapult Thrower Useless Machine"** A catapult "gets rid of" the projectile thing everytime it is placed on catapult. A robot "brings the projectile thing back to the catapult." Cooperatively, these devices busily work together at conflicting goals to accomplish nothing.
+4. **"Catapult Gets Rid off Projectile"** A catapult "gets rid of" the projectile thing everytime it is placed on catapult. A robot "brings the projectile thing back to the catapult." Cooperatively, these devices busily work together at conflicting goals to accomplish nothing.
+    
+    ![](https://user-images.githubusercontent.com/46929977/52112866-dc205100-262d-11e9-8d52-29f710883870.jpg)
+                                
+                                 Fig-Catapult Thrower Useless Machine
 
     https://www.instructables.com/id/Pretty-Useless-Machine/
 
