@@ -75,7 +75,7 @@ Image of a FidgetCube, Fig.02[2]
 
 ## Components And Sub Components Required
 * DC Motors
-* Arduino UNO*
+* Arduino Mega
 * 2 Channel Relay
 * Potentiometer 10k
 * Toy Servo SG90
@@ -93,7 +93,7 @@ Image of a FidgetCube, Fig.02[2]
 Sl No.|Components|Working Principle|Links
 -|-|-|-
 1|DC Motors|Whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force|https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html
-2|Arduino UNO|The Arduino Uno board is a micro controller based on the ATmega328|https://www.edgefx.in/arduino-uno-board-tutorial-and-its-applications/
+2|Arduino Mega|The Arduino Mega board is a micro controller based on the ATmega328|https://www.edgefx.in/arduino-mega-board-tutorial-and-its-applications/
 3|2 Channel Relay| Controlling circuits by a low-power signal or when several circuits must be controlled by one signal.|https://sites.google.com/site/summerfuelrobots/arduino-sensor-tutorials/2-channel-relay-module
 4|Potentiometer 10k|For a wire having uniform area of cross section and uniform composition,the potential drop is directly proportional to the length of wire.|https://www.quora.com/What-is-the-principle-of-potentiometer
 5|Toy Servo SG90|The position sensor senses the position of the shaft from its definite position and feeds the information to the control circuit which controls the direction of rotation of the DC motor to get the required position.|https://www.elprocus.com/servo-motor/
