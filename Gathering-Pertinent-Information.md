@@ -38,6 +38,10 @@ video to release stress: https://www.youtube.com/watch?v=8ZmtW8J8UR0
 
 3. **"Head banging bot against keyboard"** built by Swedish inventor Simone Giertz.The machine feels that internet is the worst source to use,so it disturbs the user by contradicting with internet.
 
+    ![untitled](https://user-images.githubusercontent.com/46929977/52114307-bc8b2780-2631-11e9-9a57-a76f6bb3b926.png)
+
+                           Fig-Head banging bot against keyboard
+
     https://www.theguardian.com/technology/2016/mar/17/youtube-queen-robots-simone-giertz-inventor
 
 4. **"Catapult Gets Rid off Projectile"** A catapult "gets rid of" the projectile thing everytime it is placed on catapult. A robot "brings the projectile thing back to the catapult." Cooperatively, these devices busily work together at conflicting goals to accomplish nothing.
