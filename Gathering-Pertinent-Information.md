@@ -23,7 +23,10 @@ video to release stress: https://www.youtube.com/watch?v=8ZmtW8J8UR0
 ## DIY Project
 1. **“Leave Me Alone Box”** built by Michael Seedman. Flip its switch on, and an arm reaches out of a door to turn the switch back off. To paraphrase The Terminator, that’s what it does, that’s all it does, and it will not stop until its circuit is dead.
 
-https://makezine.com/projects/the-most-useless-machine/
+   ![](https://www.geek.com/wp-content/uploads/2014/06/Useless-625x350.jpg)
+  
+                    Fig-Leave Me Alone Box
+   https://makezine.com/projects/the-most-useless-machine/
 
 2. **"New Useless Machine Does The Twist"** BUILT BY Vladimir. The useless part of the machine is the lifting mechanism – a servo turns a pulley, which uses a magnet on a rope to lift the vase. Upon reaching a certain point, the vase drops, and the magnet is once again lowered to lift it back up again.
 
