@@ -6,6 +6,7 @@ In this world of nearly unlimited technology is leading to a life that is so fas
 When considering 1800, in only 200 years, the world’s urban population has grown from 2 percent to nearly 50 percent of all people. The most striking examples of the urbanization of the world are the mega cities of 10 million or more people. In 1975 only four mega cities existed, in 2000 there were 18. And by 2015 the UN estimates that there will be 22.5 Much of the future growth, however, will not be in these huge agglomerations, but in the small to medium-size cities around the world. Considering this drastic change that is happening in such insane rates, humans are literally on the verge of losing their minds. Hence there is a dire need for inventions that not only will relieve stress in individuals all around the world but also will strengthen their mental ability.
 
 ![Stress pic](https://thumbs-prod.si-cdn.com/2tgS7DS-nibt7QIVjjP6a81H8VE=/800x600/filters:no_upscale():focal(652x167:653x168)/https://public-media.si-cdn.com/filer/ee/bc/eebc7565-839b-4a17-82ab-5f20a1bbf73f/h8cd2ygg-1501513898.jpg)
+
 Image that best defines what stress could look like, Fig.01[1]
 
 ## Existing solutions
@@ -14,11 +15,10 @@ Image that best defines what stress could look like, Fig.01[1]
 * Fidget spinner
 * Finger Stretcher Resistance Bands
 
-![Fidget spinner](https://ae01.alicdn.com/kf/HTB1ZPS5PVXXXXXVXFXXq6xXFXXXf/6-Colors-Tri-font-b-Spinner-b-font-Fidget-Toy-Plastic-EDC-font-b-Hand-b.jpg)
+![Fidget Cube](https://www.fluidbranding.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/g/r/green_1_2.jpg)
 
-Image of a Fidget spinner, Fig.02[2]
+Image of a FidgetCube, Fig.02[2]
 
-video to release stress: https://www.youtube.com/watch?v=8ZmtW8J8UR0
 
 ## DIY Project
 1. **“Leave Me Alone Box”** built by Michael Seedman. Flip its switch on, and an arm reaches out of a door to turn the switch back off. To paraphrase The Terminator, that’s what it does, that’s all it does, and it will not stop until its circuit is dead.
@@ -54,6 +54,7 @@ video to release stress: https://www.youtube.com/watch?v=8ZmtW8J8UR0
 
     Working Video:  https://www.youtube.com/watch?v=zhtSSgpqeMI
 
+
 ## Websites related to our project
 *1. https://hackaday.com/tag/useless-machine/
 
@@ -70,8 +71,42 @@ video to release stress: https://www.youtube.com/watch?v=8ZmtW8J8UR0
 *7. https://www.prb.org/urbanization-an-environmental-force-to-be-reckoned-with/
 
 *8. https://www.instructables.com/id/Pretty-Useless-Machine/
+
+
+## Components And Sub Components Required
+* DC Motors
+* Arduino UNO*
+* 2 Channel Relay
+* Potentiometer 10k
+* Toy Servo SG90
+* Stepper Motor
+* Jumper Wire
+* IR Sensor
+* Bread Board
+* LED
+* Stepper Motor Driver
+* 7805 IC
+* Resistor Box
+
+
+## Components And Their Working Principle
+Sl No.|Components|Working Principle|Links
+-|-|-|-
+1|DC Motors|Whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force|https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html
+2|Arduino UNO|The Arduino Uno board is a micro controller based on the ATmega328|https://www.edgefx.in/arduino-uno-board-tutorial-and-its-applications/
+3|2 Channel Relay| Controlling circuits by a low-power signal or when several circuits must be controlled by one signal.|https://sites.google.com/site/summerfuelrobots/arduino-sensor-tutorials/2-channel-relay-module
+4|Potentiometer 10k|For a wire having uniform area of cross section and uniform composition,the potential drop is directly proportional to the length of wire.|https://www.quora.com/What-is-the-principle-of-potentiometer
+5|Toy Servo SG90|The Servo Motor basically consists of a DC Motor, a Gear system, a position sensor and a control circuit. The DC motors get powered from a battery and run at high speed and low torque. The Gear and shaft assembly connected to the DC motors lower this speed into sufficient speed and higher torque. The position sensor senses the position of the shaft from its definite position and feeds the information to the control circuit. The control circuit accordingly decodes the signals from the position sensor and compares the actual position of the motors with the desired position and accordingly controls the direction of rotation of the DC motor to get the required position.|https://www.elprocus.com/servo-motor/
+6|Stepper Motor|Unlike poles attract each other and like poles repel each other.|https://www.electricaltechnology.org/2016/12/stepper-motor-construction-types-and-modes-of-operation.html|
+7|Jumper Wire|Current flows through a conductor when potential difference is applied|-
+8|IR Sensor|Emits IR rays in order to sense some aspects of the surroundings.|https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
+9|*Bread Board*|An array of conductive metal clips encased in a box made of white ABS plastic, where each clip is insulated with another clips.|https://www.engineersgarage.com/insight/how-breadboard-works
+10|LED|When a suitable voltage is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons.|https://www.toppr.com/bytes/principles-of-led/
+11|Stepper Motor Driver|Provides the necessary current and voltage to a Stepper Motor so that it has a smooth operation.|https://www.electronicshub.org/stepper-motor-driver-circuit/
+12|7805 IC|A voltage regulator IC maintains the output voltage at a constant value|https://electronicsforu.com/resources/learn-electronics/7805-ic-voltage-regulator
+13|Resistor Box|Control the specific value of current to flow through the circuit.|https://circuitglobe.com/resistance-box.html
  
 
 ## Reference
 * 1.Stress Pic:- https://www.smithsonianmag.com/science-nature/what-happens-your-body-when-youre-stressed-180964357/
-* 2.Fidget spinner:- http://www.dealofthedaytips.com/products/6-colors-tri-spinner-fidget-toy-plastic-edc-hand-spinner-for-autism-and-adhd-anxiety-stress-relief-focus-toys-kids-gift/
+* 2.Fidget Cube:- https://www.fluidbranding.com/toys-games-kids/indoor-toys-games/fidget-cube-1287821383.html
