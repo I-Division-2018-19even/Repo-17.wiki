@@ -28,10 +28,15 @@ https://makezine.com/projects/the-most-useless-machine/
 
    https://hackaday.com/tag/useless-machine/
 
-3.**"Head banging bot against keyboard"** built by Swedish inventor Simone Giertz.The machine feels that internet is the worst source to use,so it disturbs the user by contradicting with internet.
+3. **"Head banging bot against keyboard"** built by Swedish inventor Simone Giertz.The machine feels that internet is the worst source to use,so it disturbs the user by contradicting with internet.
 
-https://www.theguardian.com/technology/2016/mar/17/youtube-queen-robots-simone-giertz-inventor
+    https://www.theguardian.com/technology/2016/mar/17/youtube-queen-robots-simone-giertz-inventor
 
+4. **"Catapult Thrower Useless Machine"** A catapult "gets rid of" the projectile thing everytime it is placed on catapult. A robot "brings the projectile thing back to the catapult." Cooperatively, these devices busily work together at conflicting goals to accomplish nothing.
+
+    https://www.instructables.com/id/Pretty-Useless-Machine/
+
+    Working Video:  https://www.youtube.com/watch?v=zhtSSgpqeMI
 
 ## Websites related to our project
 *1. https://hackaday.com/tag/useless-machine/
@@ -44,9 +49,11 @@ https://www.theguardian.com/technology/2016/mar/17/youtube-queen-robots-simone-g
 
 *5. https://spy.com/2018/odds-ends/miscellaneous/fidget-spinner-alternatives-stress-relief-96872/
 
-*6.http://webtoptenz.com/top-10-tech-news-website/
+*6. http://webtoptenz.com/top-10-tech-news-website/
 
-*7.https://www.prb.org/urbanization-an-environmental-force-to-be-reckoned-with/
+*7. https://www.prb.org/urbanization-an-environmental-force-to-be-reckoned-with/
+
+*8. https://www.instructables.com/id/Pretty-Useless-Machine/
  
 
 ## Reference
