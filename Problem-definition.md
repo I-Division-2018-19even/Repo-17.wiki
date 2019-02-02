@@ -14,11 +14,41 @@
 |1.| What exactly should we build? | A useless machine that serves no purpose.  | Objective  |
 |2.| What is the purpose of the prototype? | A prototype that relieves mental as well as physical stress.  |  Objective |
 |3.| Should it be a game or just an entertaining prototype? | It must be useless and relieve stress.  | Objective |
-|4.| For what age group should it be? | Since it is for office employees it should target 25-40 year age group.  | Objective  |
-|5.|Machine should be stationary or movable?  | It must be stationary.  | Constraint |
-|6.| What should be the size of the Useless Machine? |Size should not be greater than 2*2 feet.   | Constraint  |
+|4.| Should it interact with human body? | It would be great if it responds to human actions.  | Objective  |
+|5.| How long should the machine last? | It should last for about 4-5 years.   | Objective  |
+|6.| What should be the size of the Useless Machine? |Size should not be greater than 2*2 feet.   | Constraint  | 
 |7.| What should be the cost of the Useless Machine? | Cost should be maximum up to 4000 rupees.  | Constraint  |
-|8.| Should it interact with human body? | It would be great if it responds to human actions.  | Function |
-|9.| Should it run for only one time or should be repetitive? | Repetitive would be nice. | Function |
-|10.| Interaction should be full bodied? | No hands or legs would be enough.  | Function |
+|8.|How much should it weigh? | It should weigh not more than 2.5 Kg | Constraint |
+|9.|  | Function |
+|10.| Should it run for only one time or should be repetitive? | Repetitive would be nice. | Function |
+|11.| Should it be manual or automated? | It must be selective.  | Function |
 
+
+
+| Goals |  Cost Efficient |  Safety | Interaction  | Durability  | Score  | 
+|-------|---|---|---|---|---| 
+|  Cost Efficient  |  ***  | 0   | 0  | 0 | 0 |
+|  Safety          |  1    |  ***|   1| 1 | 3 |
+|  Interaction     | 1     | 0   | ***| 1 | 2 |
+|  Durability      | 1     | 0   |  0 |***| 1 |
+
+###  Ranking the objectives in order of decreasing value of importance and the list is:
+1. Safety
+2. Interaction 
+3. Durable
+4. Cost Efficient
+
+### Problem Definition version 1.1
+There is a need for an innovative useless machine as an entertainment source in a company workplace. Company management expects the machine to aid for stress relieving of their employees. 
+
+### 1.3 Identify Constraints
+1. Cost must not 4000.
+2. Size should be under 2*2 sq ft.
+3. It should not exceed 3 Kg.
+
+
+### Problem Definition version 1.2
+There is a need for an innovative useless machine as an entertainment source in a company workplace. The prototype should serve no purpose but should be efficient in relieving the stress of the employees working there. It must be safe to use and non hazardous in nature. The prototype should be interact with the human body. It must be Durable and last up to 4-5 years. It must be cost efficient i.e. should not cost more than 4000 rupees . The size of the prototype should be under 2*2 sq feet.       
+     
+### Problem Definition version 1.3
+There is a need for an innovative useless machine as an entertainment source in a company workplace. The prototype should serve no purpose but should be efficient in relieving the stress of the employees working there. It must be safe to use and non hazardous in nature. The prototype should be interact with the human body. It must be Durable and last up to 4-5 years. It must be cost efficient i.e. should not cost more than 4000 rupees . The size of the prototype should be under 2*2 sq feet. 
