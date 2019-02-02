@@ -2,17 +2,21 @@
 There is a need for an innovative useless machine as an entertainment source in a company workplace. Company management expects the machine to aid for stress relieving of their employees. 
 
   
-## Case Study
-**1.Need Statement**:Useless Machine
+## *Case Study
+**1. Need Statement**:Useless Machine
  
-**2. Designer**: Darshanjyoti Talukdar(960); Anush Byakodi(902); Debabrata Maity(928); Ashutosh Chauhan(911); Devansh Tiwari(963)
+**2. Designer**: Darshanjyoti Talukdar(960),
+ Anush Byakodi (902),
+ Debabrata Maity (928), 
+ Ashutosh Chauhan (911), 
+ Devansh Tiwari (963)
 
 **3. Clients**: Prof. Raghuraja Adi
 
 **4. Users**: Office Employees(Adults) 
 
 
-### Questions and answers table 
+### *Questions and answers table 
 
 | Sl.No.| Questions | Answers |  Category |
 |---|---|---|---|                        
@@ -29,10 +33,12 @@ There is a need for an innovative useless machine as an entertainment source in 
 |11.| Should it be manual or automated? | It must be selective.  | Function |
 
 
+
 Following was the information obtained through basic research and customer interaction.
+
 |SL. No.| Observation and from Lit. Survey | Requirements |
 |--- |---| --- |
-|1.| Based on the weights of other prototypes, the convenient weight could be  |  The total weight of the prototype should be under 2.5 kgs.    |
+|1.| Based on the weights of other prototypes, the convenient weight could be  |  The total weight of the prototype should be under 2.5 kgs.|
 |2.| The age group working in offices and experiencing stress.  |  It must target the age group of 25-40 years.   |
 |3.|  Based on the products available in market for same purpose. | Price of the prototype should lie between 1000-4000 rupees.    |
 |4.| Offices should not comprise the things that could harm their employees in anyway possible. |  Materials used must be non toxic and non hazardous.  |
