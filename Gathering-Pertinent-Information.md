@@ -128,12 +128,53 @@ The relay module is an electrically operated switch that allows you to turn on o
 Potentiometers also known as POT, are nothing but variable resistors. They can provide a variable resistance by simply varying the knob on top of its head. It can be classified based on two main parameters. One is their Resistance (R-ohms) itself and the other is its Power (P-Watts) rating.Potentiometer has three terminls and it's easy to understand.If we measure the resistance between terminal 1 and terminal 3 we will get a value of 10k because both the terminals are fixed ends of the potentiometer. Now, let us place the wiper exactly at 25% from terminal 1 as shown above and if we measure the resistance between 1 and 2 we will get 25% of 10k which is 2.5K and measuring across terminal 2 and 3 will give a resistance of 7.5K.
 So the terminals 1 and 2 or terminals 2 and 3 can be used to obtain the variable resistance and the knob can be used to vary the resistance and set the required value.
 
+
 ![](https://www.parts-express.com/Data/Default/Images/Catalog/Original/023-530_HR_0.jpg)
 
 # *Toy servo SG90
 Servos are controlled by sending them a pulse of variable width. The control wire is used to send this pulse. The parameters for this pulse are that it has a minimum pulse, a maximum pulse, and a repetition rate. Given the rotation constraints of the servo, neutral is defined to be the position where the servo has exactly the same amount of potential rotation in the clockwise direction as it does in the counter clockwise direction. It is important to note that different servos will have different constraints on their rotation but they all have a neutral position, and that position is always around 1.5 milliseconds (ms).
 
 ![toy servo sg90](https://user-images.githubusercontent.com/46934864/52141679-7b6c3500-267c-11e9-897a-ab7b2728f308.jpg)
+
+# *stepper motor
+A stepper mottor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.
+
+![](http://3.bp.blogspot.com/-zJe5mac-7H4/UfrHxuzXzWI/AAAAAAAAAC0/cP72TMSjgXY/s1600/stepper_motor_inside.jpg)
+
+# * Jumper wire
+A jump wire (also known as jumper wire, or jumper) is an electrical wire, or group of them in a cable, with a connector or pin at each end (or sometimes without them – simply "tinned"), which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering.Though jumper wires come in a variety of colors, the colors don’t actually mean anything. This means that a red jumper wire is technically the same as a black one. But the colors can be used to your advantage in order to differentiate between types of connections, such as ground or power.
+
+
+
+# *IR sensor
+An infrared sensor emits and/or detects infrared radiation to sense its surroundings.Infrared sensors can be passive or active. Passive infrared sensors are basically Infrared detectors. Passive infrared sensors do not use any infrared source and detects energy emitted by obstacles in the field of view. They are of two types: quantum and thermal. Thermal infrared sensors use infrared energy as the source of heat and are independent of wavelength. Thermocouples, pyroelectric detectors and bolometers are the common types of thermal infrared detectors.
+
+![](http://cdn.shopify.com/s/files/1/0672/9409/products/infrared_object_detection_large_2cf28db5-18c5-47f8-806b-1b239ab41bfe_1024x1024.jpg?v=1435582460)
+
+# * Bread board
+Bread board is a thin plastic board used to hold electronic components (transistors, resistors, chips, etc.) that are wired together. Used to develop prototypes of electronic circuits, the boards can be reused for future jobs. Breadboards can also be used to create one-of-a-kind systems, although commercial products placed on printed circuit boards are typically much more robust and can handle greater frequencies.
+
+![](https://cdn.sparkfun.com/assets/0/3/f/f/1/51758c9ece395fd266000000.jpg)
+
+# * LED
+A light-emitting diode (LED) is a semiconductor light source that emits light when current flows through it. Electrons in the semiconductor recombine with electron holes, releasing energy in the form of photons. This effect is called electroluminescence. The color of the light (corresponding to the energy of the photons) is determined by the energy required for electrons to cross the band gap of the semiconductor. White light is obtained by using multiple semiconductors or a layer of light-emitting phosphor on the semiconductor device.
+
+![](https://openclipart.org/image/2400px/svg_to_png/227531/plus_minus_of_LED_2.png)
+
+# *stepper motor driver
+Stepper motor drivers are specifically designed to drive stepper motors, which are capable of continuous rotation with precise position control, even without a feedback system. Our stepper motor drivers offer adjustable current control and multiple step resolutions, and they feature built-in translators that allow a stepper motor to be controlled with simple step and direction inputs. These modules are generally basic carrier boards for a variety of stepper motor driver ICs that offer low-level interfaces like inputs for directly initiating each step.
+
+![](http://s3.electrodragon.com/wp-content/uploads/2014/07/TB6560-3A-Stepper-Motor-Driver-Board-Single-Axis-01.jpg)
+
+# *7805 IC
+ A voltage regulator IC maintains the output voltage at a constant value. 7805 IC, a member of 78xx series of fixed linear voltage regulators used to maintain such fluctuations, is a popular voltage regulator integrated circuit (IC). 
+
+![](https://i.ytimg.com/vi/sr7jmHj8c0k/maxresdefault.jpg)
+
+# * Resistor Box
+A resistor is a passive two-terminal electrical component that implements electrical resistance as a circuit element. In electronic circuits, resistors are used to reduce current flow, adjust signal levels, to divide voltages, bias active elements, and terminate transmission lines, among other uses. High-power resistors that can dissipate many watts of electrical power as heat, may be used as part of motor controls, in power distribution systems, or as test loads for generators. 
+
+![](http://www.vkscientific.com/media/catalog/product/cache/1/thumbnail/600x/2e3c6ce5619bd4eb0512a71cce5b223c/v/k/vksi-le-pm0007.gif)
 
 ## Direct Available Solutions
 1. Massage Chair :- A robotic massage chair contains internal electronic motors and gears designed to massage the person sitting in them. Most robotic massage chairs have some form of controller to vary the type, location, or intensity of massage.
