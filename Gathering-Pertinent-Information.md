@@ -144,7 +144,7 @@ A stepper mottor is a brushless DC electric motor that divides a full rotation i
 # * Jumper wire
 A jump wire (also known as jumper wire, or jumper) is an electrical wire, or group of them in a cable, with a connector or pin at each end (or sometimes without them – simply "tinned"), which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering.Though jumper wires come in a variety of colors, the colors don’t actually mean anything. This means that a red jumper wire is technically the same as a black one. But the colors can be used to your advantage in order to differentiate between types of connections, such as ground or power.
 
-
+![](![jumperwire-male-01-l](https://user-images.githubusercontent.com/46934864/52160584-7b048600-26de-11e9-83cc-fd0fb562bb4a.jpg))
 
 # *IR sensor
 An infrared sensor emits and/or detects infrared radiation to sense its surroundings.Infrared sensors can be passive or active. Passive infrared sensors are basically Infrared detectors. Passive infrared sensors do not use any infrared source and detects energy emitted by obstacles in the field of view. They are of two types: quantum and thermal. Thermal infrared sensors use infrared energy as the source of heat and are independent of wavelength. Thermocouples, pyroelectric detectors and bolometers are the common types of thermal infrared detectors.
