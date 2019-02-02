@@ -19,7 +19,7 @@
 |6.| What should be the size of the Useless Machine? |Size should not be greater than 2*2 feet.   | Constraint  | 
 |7.| What should be the cost of the Useless Machine? | Cost should be maximum up to 4000 rupees.  | Constraint  |
 |8.|How much should it weigh? | It should weigh not more than 2.5 Kg | Constraint |
-|9.|  | Function |
+|9.|  Should the machine show the process completion?| It must indicate or at least give a buzz sound.|Function | 
 |10.| Should it run for only one time or should be repetitive? | Repetitive would be nice. | Function |
 |11.| Should it be manual or automated? | It must be selective.  | Function |
 
@@ -39,7 +39,7 @@
 4. Cost Efficient
 
 ### Problem Definition version 1.1
-There is a need for an innovative useless machine as an entertainment source in a company workplace. Company management expects the machine to aid for stress relieving of their employees. 
+There is a need for an innovative useless machine as an entertainment source in a company workplace. It should be safe to use, must be interactive in nature, durable and cost efficient. Company management expects the machine to aid for stress relieving of their employees. 
 
 ### 1.3 Identify Constraints
 1. Cost must not 4000.
