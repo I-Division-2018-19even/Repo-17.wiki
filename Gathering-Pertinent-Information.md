@@ -15,7 +15,7 @@ Image that best defines what stress could look like, Fig.01[1]
 * Fidget spinner
 * Finger Stretcher Resistance Bands
 
-![Fidget Cube](https://www.fluidbranding.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/g/r/green_1_2.jpg)
+![](https://i5.walmartimages.com/asr/ad3fa715-a6a4-4bab-af61-a501b617b939_1.725bba1cf5f36e1b1e9a3b1183042c6c.jpeg?odnHeight=450&odnWidth=450&odnBg=FFFFFF)
 
 Image of a FidgetCube, Fig.02[2]
 
@@ -188,32 +188,35 @@ A resistor is a passive two-terminal electrical component that implements electr
 ![](http://www.vkscientific.com/media/catalog/product/cache/1/thumbnail/600x/2e3c6ce5619bd4eb0512a71cce5b223c/v/k/vksi-le-pm0007.gif)
 
 ## Direct Available Solutions
-1.Spire :- Spire is a wearable activity tracker worn on the waistband or bra strap designed to analyze breath rates to determine levels of tension, calm, or focus.
+1.**Spire** :- Spire is a wearable activity tracker worn on the waistband or bra strap designed to analyze breath rates to determine levels of tension, calm, or focus.
+
 ![](https://cdn0.tnwcdn.com/wp-content/blogs.dir/1/files/2015/10/Screen-Shot-2015-10-07-at-16.22.57-520x314.png)
 
 Image of spire [20]
 
-2.Hypnocube Animated LED Cube:- Hypnocube is a great gadget to kick off this gallery. It's a fairly sizable cube with LED lights arranged neatly inside that turn on/off in varying patterns and in varying colors.
+2.**Hypnocube Animated LED Cube**:- Hypnocube is a great gadget to kick off this gallery. It's a fairly sizable cube with LED lights arranged neatly inside that turn on/off in varying patterns and in varying colors.
 
 ![Hypnocube](http://www.realcoolgadgets.com/wp-content/uploads/2014/06/4x4x4-led-cube.jpg)
 
 Image of a Hypnocube in action[21]
 
-3.Ergo Chair:- The Ergo Chair is a simple yet ingenious chair that allows the body to sit up correctly.
+3.**Ergo Chair**:- The Ergo Chair is a simple yet ingenious chair that allows the body to sit up correctly.
 
 ![Ergo](https://www.theergochair.com/image/cache/data/products/the-ergo-chair-pearl-white-600x600.jpg)
 Image of Ergo Cube[22]
 
-4.White Noise Machine:- White noise machine produces white noise which can help drown out your surroundings.
+4.**White Noise Machine**:- White noise machine produces white noise which can help drown out your surroundings.
 
-![WNM](https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ivffuGXYA8X0/v1/1000x-1.jpg)
+![](http://roytold.me/wp-content/uploads/2019/01/snooz-time-pillows-the-characteristics-snooztime-dreamer-pillow.jpg)
+
 Image of a White noise machine[23]
 
-5.Hibery String Ball:- A Spongy Ball that has various strings attached that helps relieve stress.
+5.**Hibery String Ball**:- A Spongy Ball that has various strings attached that helps relieve stress.
 
 ![HIB](https://images-na.ssl-images-amazon.com/images/I/51CLiPZNXvL.jpg)
 
 Image of a Hibery String Ball[24]
+
 
 ## Related products available in market:-
 
