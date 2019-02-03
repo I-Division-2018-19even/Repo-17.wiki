@@ -20,7 +20,7 @@ There is a need for an innovative useless machine as an entertainment source in 
 
 | Sl.No.| Questions | Answers |  Category |
 |---|---|---|---|                        
-|1.| What exactly should we build? | A useless machine that serves no purpose.  | Objective  |
+|1.| What exactly should we build? | A useless prototype that serves no purpose.  | Objective  |
 |2.| What is the purpose of the prototype? | A prototype that relieves mental as well as physical stress.  |  Objective |
 |3.| Should it be a game or just an entertaining prototype? | It must be useless and relieve stress.  | Objective |
 |4.| Should it interact with human body? | It would be great if it responds to human actions.  | Objective  |
