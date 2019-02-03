@@ -5,13 +5,13 @@ There is a need for an innovative useless machine as an entertainment source in 
 ## *Case Study
 **1. Need Statement**:Useless Machine
  
-**2. Designer**: Darshanjyoti Talukdar(960),
+**2. Designers**: Darshanjyoti Talukdar(960),
  Anush Byakodi (902),
  Debabrata Maity (928), 
  Ashutosh Chauhan (911), 
  Devansh Tiwari (963)
 
-**3. Clients**: Prof. Raghuraja Adi
+**3. Client**: Prof. Raghuraja Adi
 
 **4. Users**: Office Employees(Adults) 
 
