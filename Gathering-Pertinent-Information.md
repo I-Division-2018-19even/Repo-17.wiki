@@ -96,8 +96,8 @@ When considering 1800, in only 200 years, the world’s urban population has gro
 
 
 ### Components And Their Working Principle
-Sl No.|Components|Working Principle|Links
-----|----|----|----
+|Sl No.|Components|Working Principle|Links
+----|----|----|----|
 1|DC Motors|Whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force|https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html
 2|Arduino Mega|The Arduino Mega board is a micro controller based on the ATmega328|https://www.edgefx.in/arduino-mega-board-tutorial-and-its-applications/
 3|2 Channel Relay| Controlling circuits by a low-power signal or when several circuits must be controlled by one signal.|https://sites.google.com/site/summerfuelrobots/arduino-sensor-tutorials/2-channel-relay-module
