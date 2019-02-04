@@ -27,21 +27,21 @@ When considering 1800, in only 200 years, the world’s urban population has gro
 
 ![](https://ae01.alicdn.com/kf/HTB1F_xtKFXXXXblaXXXq6xXFXXXb/NEW-Turns-Itself-Off-Useless-Box-Leave-Me-Alone-Machine-Fully-Assembled-in-Real-Wood-Free.jpg)
   
-                    Fig-Leave Me Alone Box
+                    Fig-Leave Me Alone Box[3]
    
 
 2. **"New Useless Machine Does The Twist"** BUILT BY Vladimir. The useless part of the machine is the lifting mechanism – a servo turns a pulley, which uses a magnet on a rope to lift the vase. Upon reaching a certain point, the vase drops, and the magnet is once again lowered to lift it back up again.[3]
 
    ![](https://hackadaycom.files.wordpress.com/2017/06/twisty-vase-automation-with-adafruit-circuit-playground-pdvpux7nefimkv-shot0001_featured.png?w=646)
 
-                Fig-Vladimir with Twisty Vase Automation with Adafruit Circuit Playground
+                Fig-Vladimir with Twisty Vase Automation with Adafruit Circuit Playground[4]
 
   
 3. **"Head banging bot against keyboard"** built by Swedish inventor Simone Giertz.The machine feels that internet is the worst source to use,so it disturbs the user by contradicting with internet.[4]
 
     ![untitled](https://user-images.githubusercontent.com/46929977/52114307-bc8b2780-2631-11e9-9a57-a76f6bb3b926.png)
 
-                           Fig-Head banging bot against keyboard
+                           Fig-Head banging bot against keyboard[5]
 
     
 
@@ -49,7 +49,7 @@ When considering 1800, in only 200 years, the world’s urban population has gro
     
     ![](https://user-images.githubusercontent.com/46929977/52112866-dc205100-262d-11e9-8d52-29f710883870.jpg)
                                 
-                                 Fig-Catapult Thrower Useless Machine
+                                 Fig-Catapult Thrower Useless Machine[6]
 
    
 
