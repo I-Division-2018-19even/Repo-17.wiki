@@ -242,7 +242,7 @@ A resistor is a passive two-terminal electrical component that implements electr
 
                             Image of a White noise machine[Fig-23]
 
-5.**Koosh**:- A Spongy Ball that has various strings attached that helps relieve stress.[10]
+5.**Koosh ball**:- A Spongy Ball that has various strings attached that helps relieve stress.[10]
 
 ![HIB](https://images-na.ssl-images-amazon.com/images/I/51CLiPZNXvL.jpg)
 
