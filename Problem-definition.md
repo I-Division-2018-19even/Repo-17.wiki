@@ -21,7 +21,7 @@ There is a need for an innovative useless machine as an entertainment source in 
 | Sl.No.| Questions | Answers |  Category |
 |---|---|---|---|                        
 |1.| What exactly should we build? | A useless prototype that serves no purpose.  | Objective  |
-|2.| What is the purpose of the prototype? | A prototype that relieves mental as well as physical stress.  |  Objective |
+|2.| What is the purpose of the prototype? | A prototype that relieves mental stress.  |  Objective |
 |3.| Should it be a game or just an entertaining prototype? | It must be useless and relieve stress.  | Objective |
 |4.| Should it interact with human body? | It would be great if it responds to human actions.  | Objective  |
 |5.| How long should the machine last? | It should last for about 4-5 years.   | Objective  |
@@ -45,30 +45,30 @@ Following was the information obtained through basic research and customer inter
 
 
 ### 1.1:- Identified Objectives are:
-1. Durable
-2. Cost Efficient
+1. Entertaining
+2. Portability
 3. Interaction 
 4. Safety
 
 
 ### 1.2:- Pairwise Comparison Chart
-| Goals |  Cost Efficient |  Safety | Interaction  | Durability  | Score  | 
+| Goals |  Portability |  Safety | Entertaining | Interaction   | Score  | 
 |-------|---|---|---|---|---| 
-|  Cost Efficient  |  ***  | 0   | 0  | 0 | 0 |
+|  Portability  |  ***  | 0   | 0  | 0 | 0 |
 |  Safety          |  1    |  ***|   1| 1 | 3 |
-|  Interaction     | 1     | 0   | ***| 1 | 2 |
-|  Durability      | 1     | 0   |  0 |***| 1 |
+|   Entertaining  | 1     | 0   | ***| 1 | 2 |
+| Interaction      | 1     | 0   |  0 |***| 1 |
 
 
 ###  *Ranking the objectives in order of decreasing value of importance and the list is:
 1. Safety
-2. Interaction 
-3. Durable
-4. Cost Efficient
+2. Entertaining 
+3. Interactive
+4. Portability
 
 
 ## *Problem Definition version 1.1
-There is a need for an innovative useless machine as an entertainment source in a company workplace. It should be safe to use, must be interactive in nature, durable and cost efficient. Company management expects the machine to aid for stress relieving of their employees. 
+There is a need for an innovative useless machine as an entertainment source in a company workplace. It should be safe to use, must be entertaining,interactive in nature and portable. Company management expects the machine to aid for stress relieving of their employees. 
 
 
 ### 1.3:- Identify Constraints
@@ -78,7 +78,7 @@ There is a need for an innovative useless machine as an entertainment source in 
 
 
 ## *Problem Definition version 1.2
-There is a need for an innovative useless machine as an entertainment source in a company workplace. The prototype should serve no purpose but should be efficient in relieving the stress of the employees working there. It must be safe to use and non hazardous in nature. The prototype should be interact with the human body. It must be Durable and last up to 4-5 years. It must be cost efficient i.e. should not cost more than 4000 rupees . The size of the prototype should be under 2*2 sq feet. 
+There is a need for an innovative useless machine as an entertainment source in a company workplace. The prototype should serve no purpose but should be efficient in relieving the stress of the employees working there. It must be safe to use and non hazardous in nature. The prototype should be entertaining, must interact with the human body. It must be cost efficient and portable. It should not cost more than 4000 rupees . The size of the prototype should be under 2*2 sq feet. 
 
       
 ### 1.4:- Establish Functions:
@@ -88,4 +88,4 @@ There is a need for an innovative useless machine as an entertainment source in 
 
    
 ## *Problem Definition version 1.3
-There is a need for an innovative useless machine as an entertainment source in a company workplace. The prototype should serve no purpose but should be efficient in relieving the mental stress as well as physical stress of the employees working there. It must be safe to use and non hazardous in nature. The prototype should be interact with the human body. It must be Durable and last up to 4-5 years. It must be cost efficient i.e. should not cost more than 4000 rupees . The size of the prototype should be under 2*2 sq feet. The prototype should have choice on manual or automatic working, should be repetitive and must show completion either by a buzz sound or LED blimps.    
+There is a need for an innovative useless machine as an entertainment source in a company workplace. The prototype should serve no purpose but should be efficient in relieving the stress of the employees working there. It must be safe to use and non hazardous in nature. The prototype should be entertaining, must interact with the human body. It must be cost efficient and portable. It should not cost more than 4000 rupees . The size of the prototype should be under 2*2 sq feet. The prototype should have choice on manual or automatic working, should be repetitive and must show completion either by a buzz sound or LED blimps.    
