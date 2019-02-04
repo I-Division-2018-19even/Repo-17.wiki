@@ -74,6 +74,10 @@ When considering 1800, in only 200 years, the world’s urban population has gro
 
 *8. https://www.instructables.com/id/Pretty-Useless-Machine/
 
+*9. https://makezine.com/projects/the-most-useless-machine/
+
+*10.https://www.theguardian.com/technology/2016/mar/17/youtube-queen-robots-simone-giertz-inventor
+
 
 ### Components And Sub Components Required
 * DC Motors
