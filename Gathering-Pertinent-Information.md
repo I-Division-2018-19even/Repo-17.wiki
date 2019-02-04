@@ -353,7 +353,3 @@ Total:- Rs.2010/-
 
 *10. https://en.wikipedia.org/wiki/Koosh_ball
 
-## Video
-
-4. Working Video:  https://www.youtube.com/watch?v=zhtSSgpqeMI
-
