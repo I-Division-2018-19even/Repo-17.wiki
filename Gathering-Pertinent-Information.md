@@ -260,6 +260,7 @@ https://www.flipkart.com/zapcase-fidget-hand-spinner-toy/p/itmeusd4uxzskzry?pid=
 * **Fidget Stick**:- Price- Rs.142/-
 
 https://www.flipkart.com/tuelip-amazing-desktop-toy-fun-dimensional-tabletop-rolling-fidget-stick-led-light-toys-set-2/p/itmf5r3hvsah7ghx?pid=SPLF5RYKXCBVRQZH&lid=LSTSPLF5RYKXCBVRQZHZXUIY4&marketplace=FLIPKART&srno=b_1_2&otracker=browse&fm=organic&iid=06a87f0d-1de6-4a86-9c82-1b33d075f355.SPLF5RYKXCBVRQZH.SEARCH
+
 ![](https://rukminim1.flixcart.com/image/612/612/jk01bww0/spin-press-launch-toy/q/z/h/amazing-desktop-toy-fun-dimensional-tabletop-toy-rolling-fidget-original-imaf7gfj2thh6gy3.jpeg?q=70)
 
 * **Stress Relieve Balls**:- Price - Rs.265/-
@@ -342,5 +343,7 @@ Total:- Rs.2010/-
 
 *5.  https://www.instructables.com/id/Pretty-Useless-Machine/
 
-    Working Video:  https://www.youtube.com/watch?v=zhtSSgpqeMI
+## Video
+
+4. Working Video:  https://www.youtube.com/watch?v=zhtSSgpqeMI
 
