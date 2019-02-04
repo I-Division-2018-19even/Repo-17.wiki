@@ -32,7 +32,7 @@ There is a need for an innovative useless machine as an entertainment source in 
 |9.|  Should the machine show the process completion?| It must indicate or at least give a buzz sound.|Function | 
 |10.| Should it have movable parts? | Yes would be good. | Function |
 |11.| Should it be manual or automated? | It must be selective.  | Function |
-|12.|Should it have a choice of 
+|12.|Should it have a choice of Energy supply?|Yes it should have a choice of either battery or Ac mains|Function| 
 
 
 Following was the information obtained through basic research and customer interaction.
@@ -81,7 +81,7 @@ There is a need for an innovative useless machine as an entertainment source in 
 
 
 ## *Problem Definition version 1.2
-There is a need for an innovative useless machine as an entertainment source in a company workplace. The prototype should serve no purpose but should be efficient in relieving the stress of the employees working there. It must be safe to use and non hazardous in nature. The prototype should be entertaining, must interact with the human body. It must be Aesthetically pleasing. It must be cost efficient and portable. It should not cost more than 4000 rupees .The weight of the prototype must be below 3kgs . The size of the prototype should be under 2*2 sq feet. 
+There is a need for an innovative useless machine as an entertainment source in a company workplace. The prototype should serve no purpose but should be efficient in relieving the stress of the employees working there. It must be safe to use and non hazardous in nature. The prototype should be entertaining, must interact with the human body. It must be Aesthetically pleasing. It must be portable. It should not cost more than 4000 rupees .The weight of the prototype must be below 3kgs . The size of the prototype should be under 2*2 sq feet. 
 
       
 ### 1.4:- Establish Functions:
@@ -91,4 +91,4 @@ There is a need for an innovative useless machine as an entertainment source in 
 
    
 ## *Problem Definition version 1.3
-There is a need for an innovative useless machine as an entertainment source in a company workplace. The prototype should serve no purpose but should be efficient in relieving the stress of the employees working there. It must be safe to use and non hazardous in nature. The prototype should be entertaining, must interact with the human body.It must be Aesthetically pleasing. It must be cost efficient and portable. It should not cost more than 4000 rupees . The size of the prototype should be under 2*2 sq feet and the weight must not exceed 3 kgs. The prototype should have choice on manual or automatic working, should have movable parts that would push/hit any object and must show completion either by a buzz sound or LED blimps.    
+There is a need for an innovative useless machine as an entertainment source in a company workplace. The prototype should serve no purpose but should be efficient in relieving the stress of the employees working there. It must be safe to use and non hazardous in nature. The prototype should be entertaining, must interact with the human body.It must be Aesthetically pleasing. It must be portable. It should not cost more than 4000 rupees . The size of the prototype should be under 2*2 sq feet and the weight must not exceed 3 kgs. The prototype should have choice on manual or automatic working, should have movable parts that would push/hit any object and must show completion either by a buzz sound or LED blimps.    
