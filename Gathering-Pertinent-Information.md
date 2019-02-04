@@ -255,6 +255,21 @@ A resistor is a passive two-terminal electrical component that implements electr
 
 
 ## Related products available in market:-
+* **Fidget Spinner**:- Price- Rs.129/-
+
+https://www.flipkart.com/zapcase-fidget-hand-spinner-toy/p/itmeusd4uxzskzry?pid=SPLEUN6KCFFZTQFF&lid=LSTSPLEUN6KCFFZTQFF4PBDJF&marketplace=FLIPKART&srno=b_1_6&otracker=browse&fm=organic&iid=5c981369-3502-4a76-8770-7996fc72c0f1.SPLEUN6KCFFZTQFF.SEARCH
+
+![](https://rukminim1.flixcart.com/image/400/400/j3j1le80/spin-press-launch-toy/q/f/f/zap-spin-blk-zapcase-original-imaeun4sfsrzhqvk.jpeg?q=90)
+
+* **Fidget Stick**:- Price- Rs.142/-
+
+https://www.flipkart.com/tuelip-amazing-desktop-toy-fun-dimensional-tabletop-rolling-fidget-stick-led-light-toys-set-2/p/itmf5r3hvsah7ghx?pid=SPLF5RYKXCBVRQZH&lid=LSTSPLF5RYKXCBVRQZHZXUIY4&marketplace=FLIPKART&srno=b_1_2&otracker=browse&fm=organic&iid=06a87f0d-1de6-4a86-9c82-1b33d075f355.SPLF5RYKXCBVRQZH.SEARCH
+![](https://rukminim1.flixcart.com/image/612/612/jk01bww0/spin-press-launch-toy/q/z/h/amazing-desktop-toy-fun-dimensional-tabletop-toy-rolling-fidget-original-imaf7gfj2thh6gy3.jpeg?q=70)
+
+* **Stress Relieve Balls**:- Price - Rs.265/-
+
+https://www.flipkart.com/mk-set-2-squish-ball-stress-relief-mesh-squishy-balls-hand-movement-gag-toy-multicolor/p/itmf6gv98p9zfdhs?pid=GTOF6GRWENYSTHWG&lid=LSTGTOF6GRWENYSTHWGZYI8Z9&marketplace=FLIPKART&srno=s_1_6&otracker=search&fm=SEARCH&iid=19c23e3c-3155-4b9f-b212-c879dca02af6.GTOF6GRWENYSTHWG.SEARCH&ppt=ProductPage&ppn=ProductPage&ssid=1t73s6ja3k0000001549262533318&qH=065b31e025591218
+![](https://cdn.shopify.com/s/files/1/0030/7917/6265/products/squishy_ball.jpeg?v=1535688679)
 
 ## Cost Estimation Of Product
 Sl.no.|Component|Cost(Rs.)
