@@ -43,7 +43,7 @@ Following was the information obtained through basic research and customer inter
 |1.| Based on the weights of other prototypes, the convenient weight could be  |  The total weight of the prototype should be under 3 kgs.|
 |2.| The age group working in offices and experiencing stress.  |  It must target the age group of 25-40 years.   |
 |3.|  Based on the products available in market for same purpose. | Price of the prototype should lie between 1000-4000 rupees.    |
-|4.| Offices should not comprise the things that could harm their employees in anyway possible. |  Materials used must be non toxic and non hazardous.  |
+|4.| Offices should not comprise the things that could harm their employees in anyway possible. |  Materials used must be non-toxic and non-hazardous.  |
 
 
 ### 1.1:- Identified Objectives are:
@@ -72,7 +72,7 @@ Following was the information obtained through basic research and customer inter
 
 
 ## *Problem Definition version 1.1
-There is a need for an innovative useless machine as an entertainment source in a company workplace. The prototype mustn't do a specific job but should be efficient in relieving the stress of the employees working there. It must be safe to use and non hazardous in nature. The prototype should be entertaining, must interact with the human body. It must be Aesthetically pleasing. It must be portable. 
+There is a need for an innovative useless machine as an entertainment source in a company workplace. The prototype mustn't do a specific job but should be efficient in relieving the stress of the employees working there. It must be safe to use and non-hazardous in nature. The prototype should be entertaining, must interact with the human body. It must be Aesthetically pleasing. It must be portable. 
 
 
 ### 1.3:- Identify Constraints
@@ -83,7 +83,7 @@ There is a need for an innovative useless machine as an entertainment source in 
 
 
 ## *Problem Definition version 1.2
-There is a need for an innovative useless machine as an entertainment source in a company workplace. The prototype mustn't do a specific job but should be efficient in relieving the stress of the employees working there. It must be safe to use and non hazardous in nature. The prototype should be entertaining, must interact with the human body. It must be Aesthetically pleasing. It must be portable. It should not cost more than 4000 rupees .The weight of the prototype must be below 3kgs . The size of the prototype should be under 2 * 2 * 2 cubic feet. It should be operable by one employee at a time. 
+There is a need for an innovative useless machine as an entertainment source in a company workplace. The prototype mustn't do a specific job but should be efficient in relieving the stress of the employees working there. It must be safe to use and non-hazardous in nature. The prototype should be entertaining, must interact with the human body. It must be Aesthetically pleasing. It must be portable. It should not cost more than 4000 rupees .The weight of the prototype must be below 3kgs . The size of the prototype should be under 2 * 2 * 2 cubic feet. It should be operable by one employee at a time. 
 
       
 ### 1.4:- Establish Functions:
@@ -94,4 +94,4 @@ There is a need for an innovative useless machine as an entertainment source in 
 
    
 ## *Problem Definition version 1.3
-There is a need for an innovative useless machine as an entertainment source in a company workplace. The prototype mustn't do a specific job but should be efficient in relieving the stress of the employees working there. It must be safe to use and non hazardous in nature. The prototype should be entertaining, must interact with the human body.It must be Aesthetically pleasing. It must be portable. It should not cost more than 4000 rupees . The size of the prototype should be under 2 * 2 * 2 cubic feet and the weight must not exceed 3 kgs. It should be operable by one employee at a time. The prototype should have choice on manual or automatic working, should have movable parts that would push/hit any object and must show completion either by a buzz sound or LED blimps. It should have a choice for energy supply either through battery or Ac mains.  
+There is a need for an innovative useless machine as an entertainment source in a company workplace. The prototype mustn't do a specific job but should be efficient in relieving the stress of the employees working there. It must be safe to use and non-hazardous in nature. The prototype should be entertaining, must interact with the human body.It must be Aesthetically pleasing. It must be portable. It should not cost more than 4000 rupees . The size of the prototype should be under 2 * 2 * 2 cubic feet and the weight must not exceed 3 kgs. It should be operable by one employee at a time. The prototype should have choice on manual or automatic working, should have movable parts that would push/hit any object and must show completion either by a buzz sound or LED blimps. It should have a choice for energy supply either through battery or Ac mains.  
