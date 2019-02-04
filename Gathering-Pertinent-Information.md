@@ -296,9 +296,9 @@ Total:- Rs.1950/-
 
 *17. Stepper motor Driver :- http://www.ces-eshop.com/dir/index.php?route=product/product&product_id=799
 
-*18. 7805 IC :- 
+*18. 7805 IC :- https://www.shopclues.com/ic-7805-pack-of-5-pieces.html
 
-*19. Resistor Box
+*19. Resistor Box :- http://www.vkscientific.com/resistance-box-plug-type.html
 
 *20.Spire:-https://thenextweb.com/contributors/2015/10/10/5-pieces-of-wearable-tech-for-meditation-mindfulness/
 
