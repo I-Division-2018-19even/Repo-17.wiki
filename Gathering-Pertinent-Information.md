@@ -192,7 +192,8 @@ A light-emitting diode (LED) is a semiconductor light source that emits light wh
 **11. Stepper motor driver**
 Stepper motor drivers are specifically designed to drive stepper motors, which are capable of continuous rotation with precise position control, even without a feedback system. Our stepper motor drivers offer adjustable current control and multiple step resolutions, and they feature built-in translators that allow a stepper motor to be controlled with simple step and direction inputs. These modules are generally basic carrier boards for a variety of stepper motor driver ICs that offer low-level interfaces like inputs for directly initiating each step.
 
-![](http://s3.electrodragon.com/wp-content/uploads/2014/07/TB6560-3A-Stepper-Motor-Driver-Board-Single-Axis-01.jpg)
+![tb6560-3a-driver-board-cnc-router-single-1-axis-controller-stepper-motor-drivers](https://user-images.githubusercontent.com/46929977/52191359-52a99280-286a-11e9-8d75-707c354f6755.jpg)
+
 
                       Image of stepper motor driver[Fig-17]
 
