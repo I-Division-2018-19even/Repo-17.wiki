@@ -29,7 +29,7 @@ There is a need for an innovative useless machine as an entertainment source in 
 |7.| What should be the size of the Useless Machine? |Size should not be greater than 2 * 2 * 2 cubic ft.   | Constraint  | 
 |8.| What should be the cost of the Useless Machine? | Cost should be maximum up to 4000 rupees.  | Constraint  |
 |9.|How much should it weight? | It should weigh not more than 3 Kg | Constraint |
-|10.|How many employees should be able to use the prototype at a time? | One Employee|Constraint|
+|10.|How many employees should be able to use the prototype at a time? | One Employee at a time.|Constraint|
 |11.|  Should the machine show the process completion?| It must indicate or at least give a buzz sound.|Function | 
 |12.| Should it have movable parts? | Yes, it would be good. | Function |
 |13.| Should it be manual or automated? | It must be selective.  | Function |
