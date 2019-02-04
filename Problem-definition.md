@@ -48,7 +48,7 @@ Following was the information obtained through basic research and customer inter
 ### 1.1:- Identified Objectives are:
 1. Entertaining
 2. Portability
-3. Interaction 
+3. Interactive 
 4. Safety
 5. Aesthetically pleasing
 
@@ -59,7 +59,7 @@ Following was the information obtained through basic research and customer inter
 |  Portability  |  ***  | 0   | 0  | 0 | 0 |0 |
 |  Safety          |  1    |  ***|   1| 1 | 1| 4|
 |   Entertaining  | 1     | 0   | ***| 1 |  1|3 |
-| Interaction      | 1     | 0   |  0 |***| 1 |2 |
+| Interactive      | 1     | 0   |  0 |***| 1 |2 |
 | Aesthetically pleasing   | 1     | 0   |  0 | 0| *** |1 |
 
 ###  *Ranking the objectives in order of decreasing value of importance and the list is:
