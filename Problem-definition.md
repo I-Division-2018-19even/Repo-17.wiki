@@ -79,7 +79,7 @@ There is a need for an innovative useless machine as an entertainment source in 
 1. Cost should not exceed 4000 rupees.
 2. Size should be under 2 * 2 * 2 cubic ft.
 3. It should not exceed 3 Kg.
-4. It should be operable by one employee.
+4. It should be operable by one employee at a time.
 
 
 ## *Problem Definition version 1.2
