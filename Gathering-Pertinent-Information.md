@@ -112,7 +112,8 @@ Sl No.|Components|Working Principle|Links
 A Dc motor is a rotatory electrical machine which converts electrical energy to mechanical energy.A Dc motor is constructed by using various sub-components like stator,rotor,brushes,poles,armature windings.A stator is a static part of the machine and rotor is rotating part of the machine.All the mentioned parts put together make up the total construction of Dc motor.
 
 ![dc motor](https://user-images.githubusercontent.com/46934864/52140570-25e25900-2679-11e9-9bc9-4fc8951858ee.jpg)
-Image of a cross section of a DC motor Fig[7]
+                                     
+                      Image of a cross section of a DC motor [Fig-7]
 
 **2. Arduino mega**
 The Arduino Mega2560 can be powered via the USB connection or with an external power supply. The power source is selected automatically. External (non-USB) power can come either from an AC-to-DC adapter (wall-wart) or battery. The adapter can be connected by plugging a 2.1mm center-positive plug into the board's power jack. Leads from a battery can be inserted in the Gnd and Vin pin headers of the POWER connector. 
@@ -121,14 +122,16 @@ The power pins are as follows:
 
 ![Mega](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/500x375/f8876a31b63532bbba4e781c30024a0a/a/0/a000067_front_1_.jpg)
 
-Image of an Arduino mega Micro controller [8] 
+
+                              Image of an Arduino mega Micro controller [Fig-8] 
 
 **3. 2 Channel Relay**
 The relay module is an electrically operated switch that allows you to turn on or off a circuit using voltage and/or current much higher than a micro controller could handle. There is no connection between the low voltage circuit operated by the micro controller and the high power circuit. The relay protects each circuit from each other. 
  
 ![](https://www.makerlab-electronics.com/my_uploads/2016/11/2-CH-Relay-02-247x233.jpg)
 
-Image of 2 Channel Relay [9]
+
+                            Image of 2 Channel Relay [Fig-9]
 
 **4. Potentiometer 10k**
 Potentiometers also known as POT, are nothing but variable resistors. They can provide a variable resistance by simply varying the knob on top of its head. It can be classified based on two main parameters. One is their Resistance (R-ohms) itself and the other is its Power (P-Watts) rating.Potentiometer has three terminls and it's easy to understand.If we measure the resistance between terminal 1 and terminal 3 we will get a value of 10k because both the terminals are fixed ends of the potentiometer. Now, let us place the wiper exactly at 25% from terminal 1 as shown above and if we measure the resistance between 1 and 2 we will get 25% of 10k which is 2.5K and measuring across terminal 2 and 3 will give a resistance of 7.5K.
@@ -136,98 +139,113 @@ So the terminals 1 and 2 or terminals 2 and 3 can be used to obtain the variable
 
 ![](http://www.ashopbd.com/wp-content/uploads/2017/04/variable-resistor-pot-rohs-volum-type-1.jpg)
 
-Image of a potentiometer 10k [10]
+
+                              Image of a potentiometer 10k [Fig-10]
 
 **5. Toy servo SG90**
 Servos are controlled by sending them a pulse of variable width. The control wire is used to send this pulse. The parameters for this pulse are that it has a minimum pulse, a maximum pulse, and a repetition rate. Given the rotation constraints of the servo, neutral is defined to be the position where the servo has exactly the same amount of potential rotation in the clockwise direction as it does in the counter clockwise direction. It is important to note that different servos will have different constraints on their rotation but they all have a neutral position, and that position is always around 1.5 milliseconds (ms).
 
 ![](https://www.diyelectronics.co.za/store/3045-large_default/towerpro-micro-9-gram-hobby-servo-sg90.jpg)
 
-Image of a toy servo [11]
+
+                             Image of a toy servo [Fig-11]
 
 **6. Stepper motor**
 A stepper mottor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.
 
 ![](http://3.bp.blogspot.com/-zJe5mac-7H4/UfrHxuzXzWI/AAAAAAAAAC0/cP72TMSjgXY/s1600/stepper_motor_inside.jpg)
 
-Image of Stepper motor[12]
+
+                             Image of Stepper motor[Fig-12]
 
 **7. Jumper wire**
 A jump wire (also known as jumper wire, or jumper) is an electrical wire, or group of them in a cable, with a connector or pin at each end (or sometimes without them – simply "tinned"), which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering.Though jumper wires come in a variety of colors, the colors don’t actually mean anything. This means that a red jumper wire is technically the same as a black one. But the colors can be used to your advantage in order to differentiate between types of connections, such as ground or power.
 
 ![jumperwire-male-01-l](https://user-images.githubusercontent.com/46934864/52160584-7b048600-26de-11e9-83cc-fd0fb562bb4a.jpg)
 
-Image of Jumper wire[13]
+
+                              Image of Jumper wire[Fig-13]
 
 **8. IR sensor**
 An infrared sensor emits and/or detects infrared radiation to sense its surroundings.Infrared sensors can be passive or active. Passive infrared sensors are basically Infrared detectors. Passive infrared sensors do not use any infrared source and detects energy emitted by obstacles in the field of view. They are of two types: quantum and thermal. Thermal infrared sensors use infrared energy as the source of heat and are independent of wavelength. Thermocouples, pyroelectric detectors and bolometers are the common types of thermal infrared detectors.
 
 ![](http://cdn.shopify.com/s/files/1/0672/9409/products/infrared_object_detection_large_2cf28db5-18c5-47f8-806b-1b239ab41bfe_1024x1024.jpg?v=1435582460)
 
-Image of IR Sensor[14]
+
+                               Image of IR Sensor[Fig-14]
 
 **9. Bread board**
 Bread board is a thin plastic board used to hold electronic components (transistors, resistors, chips, etc.) that are wired together. Used to develop prototypes of electronic circuits, the boards can be reused for future jobs. Breadboards can also be used to create one-of-a-kind systems, although commercial products placed on printed circuit boards are typically much more robust and can handle greater frequencies.
 
 ![](https://cdn.sparkfun.com/assets/0/3/f/f/1/51758c9ece395fd266000000.jpg)
 
-Image of Bread board[15]
+
+                              Image of Bread board[Fig-15]
 
 **10. LED**
 A light-emitting diode (LED) is a semiconductor light source that emits light when current flows through it. Electrons in the semiconductor recombine with electron holes, releasing energy in the form of photons. This effect is called electroluminescence. The color of the light (corresponding to the energy of the photons) is determined by the energy required for electrons to cross the band gap of the semiconductor. White light is obtained by using multiple semiconductors or a layer of light-emitting phosphorous on the semiconductor device.
 
 ![](https://www.elprocus.com/wp-content/uploads/2017/01/What-is-a-Light-Emitting-Diode.jpg)
 
-Image of LED and its components[16]
+
+                     Image of LED and its components[Fig-16]
 
 **11. Stepper motor driver**
 Stepper motor drivers are specifically designed to drive stepper motors, which are capable of continuous rotation with precise position control, even without a feedback system. Our stepper motor drivers offer adjustable current control and multiple step resolutions, and they feature built-in translators that allow a stepper motor to be controlled with simple step and direction inputs. These modules are generally basic carrier boards for a variety of stepper motor driver ICs that offer low-level interfaces like inputs for directly initiating each step.
 
 ![](http://s3.electrodragon.com/wp-content/uploads/2014/07/TB6560-3A-Stepper-Motor-Driver-Board-Single-Axis-01.jpg)
-Image of stepper motor driver[17]
+
+                      Image of stepper motor driver[Fig-17]
 
 **12. 7805 IC**
  A voltage regulator IC maintains the output voltage at a constant value. 7805 IC, a member of 78xx series of fixed linear voltage regulators used to maintain such fluctuations, is a popular voltage regulator integrated circuit (IC). 
 
 ![](https://i.ytimg.com/vi/sr7jmHj8c0k/maxresdefault.jpg)
-Image of 7805 IC[18]
+
+                            Image of 7805 IC[Fig-18]
 
 **13. Resistor Box**
 A resistor is a passive two-terminal electrical component that implements electrical resistance as a circuit element. In electronic circuits, resistors are used to reduce current flow, adjust signal levels, to divide voltages, bias active elements, and terminate transmission lines, among other uses. High-power resistors that can dissipate many watts of electrical power as heat, may be used as part of motor controls, in power distribution systems, or as test loads for generators. 
 
 ![](http://www.vkscientific.com/media/catalog/product/cache/1/thumbnail/600x/2e3c6ce5619bd4eb0512a71cce5b223c/v/k/vksi-le-pm0007.gif)
 
-Image of Resistor Box[19]
+
+                                  Image of Resistor Box[Fig-19]
 
 ## Direct Available Solutions
 1.**Spire** :- Spire is a wearable activity tracker worn on the waistband or bra strap designed to analyze breath rates to determine levels of tension, calm, or focus.
 
 ![](https://cdn0.tnwcdn.com/wp-content/blogs.dir/1/files/2015/10/Screen-Shot-2015-10-07-at-16.22.57-520x314.png)
 
-Image of spire [20]
+
+                                   Image of spire [Fig-20]
 
 2.**Hypnocube Animated LED Cube**:- Hypnocube is a great gadget to kick off this gallery. It's a fairly sizable cube with LED lights arranged neatly inside that turn on/off in varying patterns and in varying colors.
 
 ![Hypnocube](http://www.realcoolgadgets.com/wp-content/uploads/2014/06/4x4x4-led-cube.jpg)
 
-Image of a Hypnocube in action[21]
+
+                             Image of a Hypnocube in action[Fig-21]
 
 3.**Ergo Chair**:- The Ergo Chair is a simple yet ingenious chair that allows the body to sit up correctly.
 
 ![Ergo](https://www.theergochair.com/image/cache/data/products/the-ergo-chair-pearl-white-600x600.jpg)
-Image of Ergo Cube[22]
+
+                                  Image of Ergo Cube[Fig-22]
 
 4.**White Noise Machine**:- White noise machine produces white noise which can help drown out your surroundings.
 
 ![](http://roytold.me/wp-content/uploads/2019/01/snooz-time-pillows-the-characteristics-snooztime-dreamer-pillow.jpg)
 
-Image of a White noise machine[23]
+
+                            Image of a White noise machine[Fig-23]
 
 5.**Hibery String Ball**:- A Spongy Ball that has various strings attached that helps relieve stress.
 
 ![HIB](https://images-na.ssl-images-amazon.com/images/I/51CLiPZNXvL.jpg)
 
-Image of a Hibery String Ball[24]
+
+                             Image of a Hibery String Ball[Fig-24]
 
 
 ## Related products available in market:-
