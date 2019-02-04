@@ -150,20 +150,28 @@ A stepper mottor is a brushless DC electric motor that divides a full rotation i
 
 ![](http://3.bp.blogspot.com/-zJe5mac-7H4/UfrHxuzXzWI/AAAAAAAAAC0/cP72TMSjgXY/s1600/stepper_motor_inside.jpg)
 
+Image of Stepper motor[12]
+
 **7. Jumper wire**
 A jump wire (also known as jumper wire, or jumper) is an electrical wire, or group of them in a cable, with a connector or pin at each end (or sometimes without them – simply "tinned"), which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering.Though jumper wires come in a variety of colors, the colors don’t actually mean anything. This means that a red jumper wire is technically the same as a black one. But the colors can be used to your advantage in order to differentiate between types of connections, such as ground or power.
 
 ![jumperwire-male-01-l](https://user-images.githubusercontent.com/46934864/52160584-7b048600-26de-11e9-83cc-fd0fb562bb4a.jpg)
+
+Image of Jumper wire[13]
 
 **8. IR sensor**
 An infrared sensor emits and/or detects infrared radiation to sense its surroundings.Infrared sensors can be passive or active. Passive infrared sensors are basically Infrared detectors. Passive infrared sensors do not use any infrared source and detects energy emitted by obstacles in the field of view. They are of two types: quantum and thermal. Thermal infrared sensors use infrared energy as the source of heat and are independent of wavelength. Thermocouples, pyroelectric detectors and bolometers are the common types of thermal infrared detectors.
 
 ![](http://cdn.shopify.com/s/files/1/0672/9409/products/infrared_object_detection_large_2cf28db5-18c5-47f8-806b-1b239ab41bfe_1024x1024.jpg?v=1435582460)
 
+Image of IR Sensor[14]
+
 **9. Bread board**
 Bread board is a thin plastic board used to hold electronic components (transistors, resistors, chips, etc.) that are wired together. Used to develop prototypes of electronic circuits, the boards can be reused for future jobs. Breadboards can also be used to create one-of-a-kind systems, although commercial products placed on printed circuit boards are typically much more robust and can handle greater frequencies.
 
 ![](https://cdn.sparkfun.com/assets/0/3/f/f/1/51758c9ece395fd266000000.jpg)
+
+Image of Bread board[15]
 
 **10. LED**
 A light-emitting diode (LED) is a semiconductor light source that emits light when current flows through it. Electrons in the semiconductor recombine with electron holes, releasing energy in the form of photons. This effect is called electroluminescence. The color of the light (corresponding to the energy of the photons) is determined by the energy required for electrons to cross the band gap of the semiconductor. White light is obtained by using multiple semiconductors or a layer of light-emitting phosphorous on the semiconductor device.
@@ -176,16 +184,19 @@ Image of LED and its components[16]
 Stepper motor drivers are specifically designed to drive stepper motors, which are capable of continuous rotation with precise position control, even without a feedback system. Our stepper motor drivers offer adjustable current control and multiple step resolutions, and they feature built-in translators that allow a stepper motor to be controlled with simple step and direction inputs. These modules are generally basic carrier boards for a variety of stepper motor driver ICs that offer low-level interfaces like inputs for directly initiating each step.
 
 ![](http://s3.electrodragon.com/wp-content/uploads/2014/07/TB6560-3A-Stepper-Motor-Driver-Board-Single-Axis-01.jpg)
+Image of stepper motor driver[17]
 
 **12. 7805 IC**
  A voltage regulator IC maintains the output voltage at a constant value. 7805 IC, a member of 78xx series of fixed linear voltage regulators used to maintain such fluctuations, is a popular voltage regulator integrated circuit (IC). 
 
 ![](https://i.ytimg.com/vi/sr7jmHj8c0k/maxresdefault.jpg)
+Image of 7805 IC[18]
 
 **13. Resistor Box**
 A resistor is a passive two-terminal electrical component that implements electrical resistance as a circuit element. In electronic circuits, resistors are used to reduce current flow, adjust signal levels, to divide voltages, bias active elements, and terminate transmission lines, among other uses. High-power resistors that can dissipate many watts of electrical power as heat, may be used as part of motor controls, in power distribution systems, or as test loads for generators. 
 
 ![](http://www.vkscientific.com/media/catalog/product/cache/1/thumbnail/600x/2e3c6ce5619bd4eb0512a71cce5b223c/v/k/vksi-le-pm0007.gif)
+Image of Resistor Box[19]
 
 ## Direct Available Solutions
 1.**Spire** :- Spire is a wearable activity tracker worn on the waistband or bra strap designed to analyze breath rates to determine levels of tension, calm, or focus.
@@ -248,7 +259,21 @@ Total:- Rs.1950/-
 
 *11. Toy servo SG90:-https://www.diyelectronics.co.za/store/servos/63-towerpro-micro-9-gram-hobby-servo-sg90.html
 
+*12. Stepper motor :-
+
+*13. Jumper wire
+
+*14. IR Sensor
+
+*15. Bread Board
+
 *16. LED:- https://www.elprocus.com/light-emitting-diode-led-working-application/
+
+*17. Stepper motor Driver
+
+*18. 7805 IC
+
+*19. Resistor Box
 
 *20.Spire:-https://thenextweb.com/contributors/2015/10/10/5-pieces-of-wearable-tech-for-meditation-mindfulness/
 
