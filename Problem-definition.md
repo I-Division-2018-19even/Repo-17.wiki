@@ -42,7 +42,7 @@ Following was the information obtained through basic research and customer inter
 |--- |---| --- |
 |1.| Based on the weights of other prototypes, the convenient weight could be  |  The total weight of the prototype should be under 3 kgs.|
 |2.| The age group working in offices and experiencing stress.  |  It must target the age group of 25-40 years.   |
-|3.|  Based on the products available in market for same purpose. | Price of the prototype should lie between 1000-4000 rupees.    |
+|3.|  Price of prototype based on the products available in market for same purpose. | Price of the prototype should lie between 1000-4000 rupees.    |
 |4.| Offices should not comprise the things that could harm their employees in anyway possible. |  Materials used must be non-toxic and non-hazardous.  |
 
 
