@@ -31,9 +31,10 @@ There is a need for an innovative useless machine as an entertainment source in 
 |9.|How much should it weight? | It should weigh not more than 3 Kg | Constraint |
 |10.|How many employees should be able to use the prototype at a time? | One Employee at a time.|Constraint|
 |11.|  Should the machine show the process completion?| It must indicate or at least give a buzz sound.|Function | 
-|12.| Should it have movable parts? | Yes, it would be good. | Function |
+|12.| Should it show the amount of time operated | Yes, it would be good. | Function |
 |13.| Should it be manual or automated? | It must be selective.  | Function |
-|14.|Should it have a choice of Energy supply?|Yes it should have a choice of either battery or Ac mains|Function| 
+|14.|Should it denote the amount of process of completion?|Yes |Function|
+|15.| Should it be able to sense the ball?|Yes|Function|
 
 
 Following was the information obtained through basic research and customer interaction.
@@ -88,10 +89,11 @@ There is a need for an innovative useless machine as an entertainment source in 
       
 ### 1.4:- Establish Functions:
 1. The prototype must show the process completion.
-2. It must have movable parts.
-3. It should give a choice for manual or automated working.
-4. It should have a choice for energy supply.
+2. It should give a choice for manual or automated working.
+3. Periodically blinking lights denoting position of the object.
+4. It should show the amount of time operated.
+5. It should be able to sense the ball.
 
    
 ## *Problem Definition version 1.3
-There is a need for an innovative useless machine as an entertainment source in a company workplace. The prototype mustn't do a specific job but should be efficient in relieving the stress of the employees working there. It must be safe to use and non-hazardous in nature. The prototype should be entertaining, must interact with the human body.It must be Aesthetically pleasing. It must be portable. It should not cost more than 4000 rupees . The size of the prototype should be under 2 * 2 * 2 cubic feet and the weight must not exceed 3 kgs. It should be operable by one employee at a time. The prototype should have choice on manual or automatic working, should have movable parts that would push/hit any object and must show completion either by a buzz sound or LED blimps. It should have a choice for energy supply either through battery or Ac mains.  
+There is a need for an innovative useless machine as an entertainment source in a company workplace. The prototype mustn't do a specific job but should be efficient in relieving the stress of the employees working there. It must be safe to use and non-hazardous in nature. The prototype should be entertaining, must interact with the human body.It must be Aesthetically pleasing. It must be portable. It should not cost more than 4000 rupees . The size of the prototype should be under 2 * 2 * 2 cubic feet and the weight must not exceed 3 kgs. It should be operable by one employee at a time. The prototype should have choice on manual or automatic working and must show completion either by a buzz sound or LED blimps. It must have periodically blinking light denoting position of the ball/object. It should show the amount of time operated.It should be able to sense the ball and hit it automatically.
