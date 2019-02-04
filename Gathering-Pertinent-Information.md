@@ -153,7 +153,7 @@ Servos are controlled by sending them a pulse of variable width. The control wir
 **6. Stepper motor**
 A stepper mottor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.
 
-![](http://3.bp.blogspot.com/-zJe5mac-7H4/UfrHxuzXzWI/AAAAAAAAAC0/cP72TMSjgXY/s1600/stepper_motor_inside.jpg)
+![untitled](https://user-images.githubusercontent.com/46929977/52191641-c26c4d00-286b-11e9-9af3-8342421d3393.png)
 
 
                              Image of Stepper motor[Fig-12]
