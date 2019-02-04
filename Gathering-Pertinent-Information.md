@@ -23,39 +23,35 @@ When considering 1800, in only 200 years, the world’s urban population has gro
 
 
 ### DIY Project
-1. **“Leave Me Alone Box”** built by Michael Seedman. Flip its switch on, and an arm reaches out of a door to turn the switch back off. To paraphrase The Terminator, that’s what it does, that’s all it does, and it will not stop until its circuit is dead.
+1. **“Leave Me Alone Box”** built by Michael Seedman. Flip its switch on, and an arm reaches out of a door to turn the switch back off. To paraphrase The Terminator, that’s what it does, that’s all it does, and it will not stop until its circuit is dead.[1]
 
 ![](https://ae01.alicdn.com/kf/HTB1F_xtKFXXXXblaXXXq6xXFXXXb/NEW-Turns-Itself-Off-Useless-Box-Leave-Me-Alone-Machine-Fully-Assembled-in-Real-Wood-Free.jpg)
   
                     Fig-Leave Me Alone Box
-   https://makezine.com/projects/the-most-useless-machine/
+   
 
-2. **"New Useless Machine Does The Twist"** BUILT BY Vladimir. The useless part of the machine is the lifting mechanism – a servo turns a pulley, which uses a magnet on a rope to lift the vase. Upon reaching a certain point, the vase drops, and the magnet is once again lowered to lift it back up again.
+2. **"New Useless Machine Does The Twist"** BUILT BY Vladimir. The useless part of the machine is the lifting mechanism – a servo turns a pulley, which uses a magnet on a rope to lift the vase. Upon reaching a certain point, the vase drops, and the magnet is once again lowered to lift it back up again.[2]
 
    ![](https://hackadaycom.files.wordpress.com/2017/06/twisty-vase-automation-with-adafruit-circuit-playground-pdvpux7nefimkv-shot0001_featured.png?w=646)
 
                 Fig-Vladimir with Twisty Vase Automation with Adafruit Circuit Playground
 
-   https://hackaday.com/tag/useless-machine/
-
-3. **"Head banging bot against keyboard"** built by Swedish inventor Simone Giertz.The machine feels that internet is the worst source to use,so it disturbs the user by contradicting with internet.
+  
+3. **"Head banging bot against keyboard"** built by Swedish inventor Simone Giertz.The machine feels that internet is the worst source to use,so it disturbs the user by contradicting with internet.[3]
 
     ![untitled](https://user-images.githubusercontent.com/46929977/52114307-bc8b2780-2631-11e9-9a57-a76f6bb3b926.png)
 
                            Fig-Head banging bot against keyboard
 
-    https://www.theguardian.com/technology/2016/mar/17/youtube-queen-robots-simone-giertz-inventor
+    
 
-4. **"Catapult Gets Rid off Projectile"** A catapult "gets rid of" the projectile thing everytime it is placed on catapult. A robot "brings the projectile thing back to the catapult." Cooperatively, these devices busily work together at conflicting goals to accomplish nothing.
+4. **"Catapult Gets Rid off Projectile"** A catapult "gets rid of" the projectile thing everytime it is placed on catapult. A robot "brings the projectile thing back to the catapult." Cooperatively, these devices busily work together at conflicting goals to accomplish nothing.[4]
     
     ![](https://user-images.githubusercontent.com/46929977/52112866-dc205100-262d-11e9-8d52-29f710883870.jpg)
                                 
                                  Fig-Catapult Thrower Useless Machine
 
-    https://www.instructables.com/id/Pretty-Useless-Machine/
-
-    Working Video:  https://www.youtube.com/watch?v=zhtSSgpqeMI
-
+   
 
 ### Websites related to our project
 *1. https://hackaday.com/tag/useless-machine/
@@ -285,7 +281,7 @@ Sl.no.|Component|Cost(Rs.)
 
 Total:- Rs.2010/-
 
-## Reference
+## Image Reference
 *1.Stress Pic:- https://www.smithsonianmag.com/science-nature/what-happens-your-body-when-youre-stressed-180964357/
 
 *2.Fidget Cube:- https://www.fluidbranding.com/toys-games-kids/indoor-toys-games/fidget-cube-1287821383.html
@@ -333,4 +329,17 @@ Total:- Rs.2010/-
 *23.White Noise machine:-http://roytold.me/snooz-time-pillows/snooz-time-pillows-inn-photos-reviews-lounges-parkway-ave-or-phone-number-last-updated-yelp-snooztime-pillow/
 
 *24. String ball :- https://weshop.co.id/amazon/item/hibery-5-pack-monkey-stringy-balls-soft-active-fun-toy-sensory-fidgets-toys-rainbow-pom-colorful-bouncy-stress-toy-B07211MWH3.html?sid=B07211MWH3
+
+
+## Website Reference
+
+*1. https://makezine.com/projects/the-most-useless-machine/
+
+*2.  https://hackaday.com/tag/useless-machine/
+
+*3. https://www.theguardian.com/technology/2016/mar/17/youtube-queen-robots-simone-giertz-inventor
+
+*4.  https://www.instructables.com/id/Pretty-Useless-Machine/
+
+    Working Video:  https://www.youtube.com/watch?v=zhtSSgpqeMI
 
