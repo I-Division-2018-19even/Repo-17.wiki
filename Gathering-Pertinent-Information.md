@@ -169,8 +169,7 @@ A jump wire (also known as jumper wire, or jumper) is an electrical wire, or gro
 **8. IR sensor**
 An infrared sensor emits and/or detects infrared radiation to sense its surroundings.Infrared sensors can be passive or active. Passive infrared sensors are basically Infrared detectors. Passive infrared sensors do not use any infrared source and detects energy emitted by obstacles in the field of view. They are of two types: quantum and thermal. Thermal infrared sensors use infrared energy as the source of heat and are independent of wavelength. Thermocouples, pyroelectric detectors and bolometers are the common types of thermal infrared detectors.
 
-![](http://cdn.shopify.com/s/files/1/0672/9409/products/infrared_object_detection_large_2cf28db5-18c5-47f8-806b-1b239ab41bfe_1024x1024.jpg?v=1435582460)
-
+![ir sensor-500x500](https://user-images.githubusercontent.com/46929977/52191254-bed7c680-2869-11e9-8e86-54b15a574b69.png)
 
                                Image of IR Sensor[Fig-14]
 
