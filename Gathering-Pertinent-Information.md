@@ -215,34 +215,34 @@ A resistor is a passive two-terminal electrical component that implements electr
                                   Image of Resistor Box[Fig-19]
 
 ## Direct Available Solutions
-1.**Spire** :- Spire is a wearable activity tracker worn on the waistband or bra strap designed to analyze breath rates to determine levels of tension, calm, or focus.
+1.**Spire** :- Spire is a wearable activity tracker worn on the waistband or bra strap designed to analyze breath rates to determine levels of tension, calm, or focus.[6]
 
 ![](https://cdn0.tnwcdn.com/wp-content/blogs.dir/1/files/2015/10/Screen-Shot-2015-10-07-at-16.22.57-520x314.png)
 
 
                                    Image of spire [Fig-20]
 
-2.**Hypnocube Animated LED Cube**:- Hypnocube is a great gadget to kick off this gallery. It's a fairly sizable cube with LED lights arranged neatly inside that turn on/off in varying patterns and in varying colors.
+2.**Hypnocube Animated LED Cube**:- Hypnocube is a great gadget to kick off this gallery. It's a fairly sizable cube with LED lights arranged neatly inside that turn on/off in varying patterns and in varying colors.[7]
 
 ![Hypnocube](http://www.realcoolgadgets.com/wp-content/uploads/2014/06/4x4x4-led-cube.jpg)
 
 
                              Image of a Hypnocube in action[Fig-21]
 
-3.**Ergo Chair**:- The Ergo Chair is a simple yet ingenious chair that allows the body to sit up correctly.
+3.**Ergo Chair**:- The Ergo Chair is a simple yet ingenious chair that allows the body to sit up correctly.[8]
 
 ![Ergo](https://www.theergochair.com/image/cache/data/products/the-ergo-chair-pearl-white-600x600.jpg)
 
                                   Image of Ergo Cube[Fig-22]
 
-4.**White Noise Machine**:- White noise machine produces white noise which can help drown out your surroundings.
+4.**White Noise Machine**:- White noise machine produces white noise which can help drown out your surroundings.[9]
 
 ![](http://roytold.me/wp-content/uploads/2019/01/snooz-time-pillows-the-characteristics-snooztime-dreamer-pillow.jpg)
 
 
                             Image of a White noise machine[Fig-23]
 
-5.**Hibery String Ball**:- A Spongy Ball that has various strings attached that helps relieve stress.
+5.**Koosh**:- A Spongy Ball that has various strings attached that helps relieve stress.[10]
 
 ![HIB](https://images-na.ssl-images-amazon.com/images/I/51CLiPZNXvL.jpg)
 
@@ -342,6 +342,16 @@ Total:- Rs.2010/-
 *4. https://www.theguardian.com/technology/2016/mar/17/youtube-queen-robots-simone-giertz-inventor
 
 *5.  https://www.instructables.com/id/Pretty-Useless-Machine/
+
+*6. https://spire.io/#learn-more
+
+*7. https://www.zdnet.com/pictures/10-stress-relieving-gadgets-everyone-needs/
+
+*8. https://www.zdnet.com/pictures/10-stress-relieving-gadgets-everyone-needs/10/
+
+*9. https://en.wikipedia.org/wiki/White_noise_machine
+
+*10. https://en.wikipedia.org/wiki/Koosh_ball
 
 ## Video
 
