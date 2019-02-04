@@ -56,10 +56,10 @@ Following was the information obtained through basic research and customer inter
 ### 1.2:- Pairwise Comparison Chart
 | Goals |  Portability |  Safety | Entertaining | Interaction   | Aesthetically pleasing  |Score  | 
 |-------|---|---|---|---|---| --- |
-|  Portability  |  ***  | 0   | 0  | 0 |  |0 |
-|  Safety          |  1    |  ***|   1| 1 | | 3 |
-|   Entertaining  | 1     | 0   | ***| 1 |  |2 |
-| Interaction      | 1     | 0   |  0 |***|  |1 |
+|  Portability  |  ***  | 0   | 0  | 0 | 0 |0 |
+|  Safety          |  1    |  ***|   1| 1 | 1| 4|
+|   Entertaining  | 1     | 0   | ***| 1 |  1|3 |
+| Interaction      | 1     | 0   |  0 |***| 1 |2 |
 | Aesthetically pleasing   | 1     | 0   |  0 | 0| *** |1 |
 
 ###  *Ranking the objectives in order of decreasing value of importance and the list is:
