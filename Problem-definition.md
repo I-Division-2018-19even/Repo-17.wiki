@@ -26,9 +26,9 @@ There is a need for an innovative useless machine as an entertainment source in 
 |4.| Should it interact with human body? | It would be great if it responds to human actions.  | Objective  |
 |7.| Should it be aesthetically pleasing ? | It should be aesthetically pleasing.  | Objective  |
 |5.| How long should the machine last? | It should last for about 4-5 years.   | Objective  |
-|6.| What should be the size of the Useless Machine? |Size should not be greater than 2*2 sq ft.   | Constraint  | 
+|6.| What should be the size of the Useless Machine? |Size should not be greater than 2*2*2 cubic ft.   | Constraint  | 
 |7.| What should be the cost of the Useless Machine? | Cost should be maximum up to 4000 rupees.  | Constraint  |
-|8.|How much should it weight? | It should weigh not more than 2.5 Kg | Constraint |
+|8.|How much should it weight? | It should weigh not more than 3 Kg | Constraint |
 |9.|  Should the machine show the process completion?| It must indicate or at least give a buzz sound.|Function | 
 |10.| Should it have movable parts? | Yes would be good. | Function |
 |11.| Should it be manual or automated? | It must be selective.  | Function |
@@ -76,12 +76,12 @@ There is a need for an innovative useless machine as an entertainment source in 
 
 ### 1.3:- Identify Constraints
 1. Cost should not exceed 4000 rupees.
-2. Size should be under 2*2 sq ft.
+2. Size should be under 2*2*2 cubic ft.
 3. It should not exceed 3 Kg.
 
 
 ## *Problem Definition version 1.2
-There is a need for an innovative useless machine as an entertainment source in a company workplace. The prototype should serve no purpose but should be efficient in relieving the stress of the employees working there. It must be safe to use and non hazardous in nature. The prototype should be entertaining, must interact with the human body. It must be Aesthetically pleasing. It must be portable. It should not cost more than 4000 rupees .The weight of the prototype must be below 3kgs . The size of the prototype should be under 2*2 sq feet. 
+There is a need for an innovative useless machine as an entertainment source in a company workplace. The prototype should be efficient in relieving the stress of the employees working there. It must be safe to use and non hazardous in nature. The prototype should be entertaining, must interact with the human body. It must be Aesthetically pleasing. It must be portable. It should not cost more than 4000 rupees .The weight of the prototype must be below 3kgs . The size of the prototype should be under 2*2*2 cubic feet. 
 
       
 ### 1.4:- Establish Functions:
@@ -91,4 +91,4 @@ There is a need for an innovative useless machine as an entertainment source in 
 
    
 ## *Problem Definition version 1.3
-There is a need for an innovative useless machine as an entertainment source in a company workplace. The prototype should serve no purpose but should be efficient in relieving the stress of the employees working there. It must be safe to use and non hazardous in nature. The prototype should be entertaining, must interact with the human body.It must be Aesthetically pleasing. It must be portable. It should not cost more than 4000 rupees . The size of the prototype should be under 2*2 sq feet and the weight must not exceed 3 kgs. The prototype should have choice on manual or automatic working, should have movable parts that would push/hit any object and must show completion either by a buzz sound or LED blimps.    
+There is a need for an innovative useless machine as an entertainment source in a company workplace. The prototype should be efficient in relieving the stress of the employees working there. It must be safe to use and non hazardous in nature. The prototype should be entertaining, must interact with the human body.It must be Aesthetically pleasing. It must be portable. It should not cost more than 4000 rupees . The size of the prototype should be under 2*2*2 cubic feet and the weight must not exceed 3 kgs. The prototype should have choice on manual or automatic working, should have movable parts that would push/hit any object and must show completion either by a buzz sound or LED blimps.    
