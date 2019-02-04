@@ -25,7 +25,7 @@ There is a need for an innovative useless machine as an entertainment source in 
 |3.| Should it be a game or just an entertaining prototype? | It must be useless and relieve stress.  | Objective |
 |4.| Should it interact with human body? | It would be great if it responds to human actions.  | Objective  |
 |5.| How long should the machine last? | It should last for about 4-5 years.   | Objective  |
-|6.| What should be the size of the Useless Machine? |Size should not be greater than 2*2 feet.   | Constraint  | 
+|6.| What should be the size of the Useless Machine? |Size should not be greater than 2*2 sq ft.   | Constraint  | 
 |7.| What should be the cost of the Useless Machine? | Cost should be maximum up to 4000 rupees.  | Constraint  |
 |8.|How much should it weigh? | It should weigh not more than 2.5 Kg | Constraint |
 |9.|  Should the machine show the process completion?| It must indicate or at least give a buzz sound.|Function | 
