@@ -7,7 +7,8 @@ When considering 1800, in only 200 years, the world’s urban population has gro
 
 ![Stress pic](https://thumbs-prod.si-cdn.com/2tgS7DS-nibt7QIVjjP6a81H8VE=/800x600/filters:no_upscale():focal(652x167:653x168)/https://public-media.si-cdn.com/filer/ee/bc/eebc7565-839b-4a17-82ab-5f20a1bbf73f/h8cd2ygg-1501513898.jpg)
 
-Image that best defines what stress could look like, Fig.01[1]
+
+                  Image that best defines what stress could look like, Fig.01[1]
 
 ### Existing solutions
 * Fidget Cube
@@ -17,7 +18,8 @@ Image that best defines what stress could look like, Fig.01[1]
 
 ![](https://i5.walmartimages.com/asr/ad3fa715-a6a4-4bab-af61-a501b617b939_1.725bba1cf5f36e1b1e9a3b1183042c6c.jpeg?odnHeight=450&odnWidth=450&odnBg=FFFFFF)
 
-Image of a FidgetCube, Fig.02[2]
+
+                      Image of a FidgetCube, Fig.02[2]
 
 
 ### DIY Project
