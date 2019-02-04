@@ -11,7 +11,7 @@ There is a need for an innovative useless machine as an entertainment source in 
  Ashutosh Chauhan (911), 
  Devansh Tiwari (963)
 
-**3. Client**: Prof. Raghuraja Adi
+**3. Client**: Raghuraja Adi
 
 **4. Users**: Office Employees(Adults) 
 
@@ -22,17 +22,17 @@ There is a need for an innovative useless machine as an entertainment source in 
 |---|---|---|---|                        
 |1.| What exactly should we build? | A useless prototype that serves no purpose.  | Objective  |
 |2.| What is the purpose of the prototype? | A prototype that relieves mental stress.  |  Objective |
-|3.| Should it be a game or just an entertaining prototype? | It must be useless and relieve stress.  | Objective |
+|3.| Should it be portable | Yes.  | Objective |
 |4.| Should it interact with human body? | It would be great if it responds to human actions.  | Objective  |
 |7.| Should it be aesthetically pleasing ? | It should be aesthetically pleasing.  | Objective  |
 |5.| How long should the machine last? | It should last for about 4-5 years.   | Objective  |
 |6.| What should be the size of the Useless Machine? |Size should not be greater than 2*2 sq ft.   | Constraint  | 
 |7.| What should be the cost of the Useless Machine? | Cost should be maximum up to 4000 rupees.  | Constraint  |
-|8.|How much should it weigh? | It should weigh not more than 3 Kg | Constraint |
+|8.|How much should it weight? | It should weigh not more than 2.5 Kg | Constraint |
 |9.|  Should the machine show the process completion?| It must indicate or at least give a buzz sound.|Function | 
-|10.| Should it run for only one time or should be repetitive? | Repetitive would be nice. | Function |
+|10.| Should it have movable parts? | Yes would be good. | Function |
 |11.| Should it be manual or automated? | It must be selective.  | Function |
-
+|12.|Should it have a choice of 
 
 
 Following was the information obtained through basic research and customer interaction.
@@ -50,26 +50,28 @@ Following was the information obtained through basic research and customer inter
 2. Portability
 3. Interaction 
 4. Safety
+5. Aesthetically pleasing
 
 
 ### 1.2:- Pairwise Comparison Chart
-| Goals |  Portability |  Safety | Entertaining | Interaction   | Portability |Score  | 
-|-------|---|---|---|---|---| ---|
+| Goals |  Portability |  Safety | Entertaining | Interaction   | Aesthetically pleasing  |Score  | 
+|-------|---|---|---|---|---| 
 |  Portability  |  ***  | 0   | 0  | 0 |  |0 |
 |  Safety          |  1    |  ***|   1| 1 | | 3 |
 |   Entertaining  | 1     | 0   | ***| 1 |  |2 |
 | Interaction      | 1     | 0   |  0 |***|  |1 |
-| Portability   | 1     | 0   |  0 | 0| *** |1 |
+| Aesthetically pleasing   | 1     | 0   |  0 | 0| *** |1 |
 
 ###  *Ranking the objectives in order of decreasing value of importance and the list is:
 1. Safety
 2. Entertaining 
 3. Interactive
-4. Portability
+4. Aesthetically pleasing 
+5. Portability
 
 
 ## *Problem Definition version 1.1
-There is a need for an innovative useless machine as an entertainment source in a company workplace. It should be safe to use, must be entertaining,interactive in nature and portable. Company management expects the machine to aid for stress relieving of their employees. 
+There is a need for an innovative useless machine as an entertainment source in a company workplace. It should be safe to use, must be entertaining,interactive in nature, aesthetically pleasing  and portable. Company management expects the machine to aid for stress relieving of their employees. 
 
 
 ### 1.3:- Identify Constraints
@@ -79,14 +81,14 @@ There is a need for an innovative useless machine as an entertainment source in 
 
 
 ## *Problem Definition version 1.2
-There is a need for an innovative useless machine as an entertainment source in a company workplace. The prototype should serve no purpose but should be efficient in relieving the stress of the employees working there. It must be safe to use and non hazardous in nature. The prototype should be entertaining, must interact with the human body. It must be cost efficient and portable. It should not cost more than 4000 rupees . The size of the prototype should be under 2*2 sq feet. 
+There is a need for an innovative useless machine as an entertainment source in a company workplace. The prototype should serve no purpose but should be efficient in relieving the stress of the employees working there. It must be safe to use and non hazardous in nature. The prototype should be entertaining, must interact with the human body. It must be Aesthetically pleasing. It must be cost efficient and portable. It should not cost more than 4000 rupees .The weight of the prototype must be below 3kgs . The size of the prototype should be under 2*2 sq feet. 
 
       
 ### 1.4:- Establish Functions:
 1. The prototype must show the process completion.
-2. It must be repetitive.
+2. It must have movable parts.
 3. It should give a choice for manual or automated working.
 
    
 ## *Problem Definition version 1.3
-There is a need for an innovative useless machine as an entertainment source in a company workplace. The prototype should serve no purpose but should be efficient in relieving the stress of the employees working there. It must be safe to use and non hazardous in nature. The prototype should be entertaining, must interact with the human body. It must be cost efficient and portable. It should not cost more than 4000 rupees . The size of the prototype should be under 2*2 sq feet and the weight must not exceed 3 kgs. The prototype should have choice on manual or automatic working, should be repetitive and must show completion either by a buzz sound or LED blimps.    
+There is a need for an innovative useless machine as an entertainment source in a company workplace. The prototype should serve no purpose but should be efficient in relieving the stress of the employees working there. It must be safe to use and non hazardous in nature. The prototype should be entertaining, must interact with the human body.It must be Aesthetically pleasing. It must be cost efficient and portable. It should not cost more than 4000 rupees . The size of the prototype should be under 2*2 sq feet and the weight must not exceed 3 kgs. The prototype should have choice on manual or automatic working, should have movable parts that would push/hit any object and must show completion either by a buzz sound or LED blimps.    
