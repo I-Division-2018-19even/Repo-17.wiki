@@ -72,7 +72,7 @@ There is a need for an innovative useless machine as an entertainment source in 
 
 
 ### 1.3:- Identify Constraints
-1. Cost must not 4000.
+1. Cost should not exceed 4000 rupees.
 2. Size should be under 2*2 sq ft.
 3. It should not exceed 3 Kg.
 
