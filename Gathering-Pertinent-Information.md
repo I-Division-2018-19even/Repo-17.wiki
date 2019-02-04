@@ -196,6 +196,7 @@ Image of 7805 IC[18]
 A resistor is a passive two-terminal electrical component that implements electrical resistance as a circuit element. In electronic circuits, resistors are used to reduce current flow, adjust signal levels, to divide voltages, bias active elements, and terminate transmission lines, among other uses. High-power resistors that can dissipate many watts of electrical power as heat, may be used as part of motor controls, in power distribution systems, or as test loads for generators. 
 
 ![](http://www.vkscientific.com/media/catalog/product/cache/1/thumbnail/600x/2e3c6ce5619bd4eb0512a71cce5b223c/v/k/vksi-le-pm0007.gif)
+
 Image of Resistor Box[19]
 
 ## Direct Available Solutions
@@ -259,19 +260,19 @@ Total:- Rs.1950/-
 
 *11. Toy servo SG90:-https://www.diyelectronics.co.za/store/servos/63-towerpro-micro-9-gram-hobby-servo-sg90.html
 
-*12. Stepper motor :-
+*12. Stepper motor :- http://blog.inventables.com/p/stepper-motors.html
 
-*13. Jumper wire
+*13. Jumper wire :- https://learn.sparkfun.com/tutorials/redbot-assembly-guide-rev-02/redbot-sensor---line-followers
 
-*14. IR Sensor
+*14. IR Sensor :- https://store.fut-electronics.com/collections/infrared/products/infrared-object-detection-sensor
 
-*15. Bread Board
+*15. Bread Board :- https://www.ednology.com/online-pcb-design-printed-circuit-boards/
 
 *16. LED:- https://www.elprocus.com/light-emitting-diode-led-working-application/
 
-*17. Stepper motor Driver
+*17. Stepper motor Driver :- http://www.ces-eshop.com/dir/index.php?route=product/product&product_id=799
 
-*18. 7805 IC
+*18. 7805 IC :- 
 
 *19. Resistor Box
 
