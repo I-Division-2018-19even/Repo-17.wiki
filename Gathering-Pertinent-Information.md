@@ -108,7 +108,7 @@ When considering 1800, in only 200 years, the world’s urban population has gro
 12|7805 IC|A voltage regulator IC maintains the output voltage at a constant value|https://electronicsforu.com/resources/learn-electronics/7805-ic-voltage-regulator
 13|Resistor Box|Control the specific value of current to flow through the circuit.|https://circuitglobe.com/resistance-box.html
 
-### Components Description:
+### Components Description(Referencing the above mentioned links):
 **1. Dc Motors**
 
 A Dc motor is a rotatory electrical machine which converts electrical energy to mechanical energy.A Dc motor is constructed by using various sub-components like stator,rotor,brushes,poles,armature windings.A stator is a static part of the machine and rotor is rotating part of the machine.All the mentioned parts put together make up the total construction of Dc motor.
