@@ -24,6 +24,7 @@ There is a need for an innovative useless machine as an entertainment source in 
 |2.| What is the purpose of the prototype? | A prototype that relieves mental stress.  |  Objective |
 |3.| Should it be a game or just an entertaining prototype? | It must be useless and relieve stress.  | Objective |
 |4.| Should it interact with human body? | It would be great if it responds to human actions.  | Objective  |
+|7.| Should it be aesthetically pleasing ? | It should be aesthetically pleasing.  | Objective  |
 |5.| How long should the machine last? | It should last for about 4-5 years.   | Objective  |
 |6.| What should be the size of the Useless Machine? |Size should not be greater than 2*2 sq ft.   | Constraint  | 
 |7.| What should be the cost of the Useless Machine? | Cost should be maximum up to 4000 rupees.  | Constraint  |
@@ -38,7 +39,7 @@ Following was the information obtained through basic research and customer inter
 
 |SL. No.| Observation and from Lit. Survey | Requirements |
 |--- |---| --- |
-|1.| Based on the weights of other prototypes, the convenient weight could be  |  The total weight of the prototype should be under 2.5 kgs.|
+|1.| Based on the weights of other prototypes, the convenient weight could be  |  The total weight of the prototype should be under 3 kgs.|
 |2.| The age group working in offices and experiencing stress.  |  It must target the age group of 25-40 years.   |
 |3.|  Based on the products available in market for same purpose. | Price of the prototype should lie between 1000-4000 rupees.    |
 |4.| Offices should not comprise the things that could harm their employees in anyway possible. |  Materials used must be non toxic and non hazardous.  |
@@ -52,13 +53,13 @@ Following was the information obtained through basic research and customer inter
 
 
 ### 1.2:- Pairwise Comparison Chart
-| Goals |  Portability |  Safety | Entertaining | Interaction   | Score  | 
+| Goals |  Portability |  Safety | Entertaining | Interaction   | Portability |Score  | 
 |-------|---|---|---|---|---| 
-|  Portability  |  ***  | 0   | 0  | 0 | 0 |
-|  Safety          |  1    |  ***|   1| 1 | 3 |
-|   Entertaining  | 1     | 0   | ***| 1 | 2 |
-| Interaction      | 1     | 0   |  0 |***| 1 |
-
+|  Portability  |  ***  | 0   | 0  | 0 |  |0 |
+|  Safety          |  1    |  ***|   1| 1 | | 3 |
+|   Entertaining  | 1     | 0   | ***| 1 |  |2 |
+| Interaction      | 1     | 0   |  0 |***|  |1 |
+| Portability   | 1     | 0   |  0 | 0| *** |1 |
 
 ###  *Ranking the objectives in order of decreasing value of importance and the list is:
 1. Safety
@@ -88,4 +89,4 @@ There is a need for an innovative useless machine as an entertainment source in 
 
    
 ## *Problem Definition version 1.3
-There is a need for an innovative useless machine as an entertainment source in a company workplace. The prototype should serve no purpose but should be efficient in relieving the stress of the employees working there. It must be safe to use and non hazardous in nature. The prototype should be entertaining, must interact with the human body. It must be cost efficient and portable. It should not cost more than 4000 rupees . The size of the prototype should be under 2*2 sq feet. The prototype should have choice on manual or automatic working, should be repetitive and must show completion either by a buzz sound or LED blimps.    
+There is a need for an innovative useless machine as an entertainment source in a company workplace. The prototype should serve no purpose but should be efficient in relieving the stress of the employees working there. It must be safe to use and non hazardous in nature. The prototype should be entertaining, must interact with the human body. It must be cost efficient and portable. It should not cost more than 4000 rupees . The size of the prototype should be under 2*2 sq feet and the weight must not exceed 3 kgs. The prototype should have choice on manual or automatic working, should be repetitive and must show completion either by a buzz sound or LED blimps.    
