@@ -25,7 +25,7 @@ When considering 1800, in only 200 years, the world’s urban population has gro
 ### DIY Project
 1. **“Leave Me Alone Box”** built by Michael Seedman. Flip its switch on, and an arm reaches out of a door to turn the switch back off. To paraphrase The Terminator, that’s what it does, that’s all it does, and it will not stop until its circuit is dead.
 
-   ![](https://www.geek.com/wp-content/uploads/2014/06/Useless-625x350.jpg)
+![](https://ae01.alicdn.com/kf/HTB1F_xtKFXXXXblaXXXq6xXFXXXb/NEW-Turns-Itself-Off-Useless-Box-Leave-Me-Alone-Machine-Fully-Assembled-in-Real-Wood-Free.jpg)
   
                     Fig-Leave Me Alone Box
    https://makezine.com/projects/the-most-useless-machine/
@@ -289,6 +289,14 @@ Total:- Rs.2010/-
 *1.Stress Pic:- https://www.smithsonianmag.com/science-nature/what-happens-your-body-when-youre-stressed-180964357/
 
 *2.Fidget Cube:- https://www.fluidbranding.com/toys-games-kids/indoor-toys-games/fidget-cube-1287821383.html
+
+*3.Leave me alone box:-https://www.bing.com/images/search?view=detailV2&ccid=TmAdKanO&id=8DEE81C594913C3CA02DD4494071DE8B97DBCEEC&thid=OIP.TmAdKanOQfOny46j_Qv6xgHaHa&mediaurl=https%3a%2f%2fae01.alicdn.com%2fkf%2fHTB1F_xtKFXXXXblaXXXq6xXFXXXb%2fNEW-Turns-Itself-Off-Useless-Box-Leave-Me-Alone-Machine-Fully-Assembled-in-Real-Wood-Free.jpg&exph=1001&expw=1001&q=leave+me+alone+box+image&simid=608030001776691607&selectedIndex=75&ajaxhist=0
+
+*4.New useless machine does the twist:https://www.bing.com/images/search?view=detailV2&ccid=w9I0cJqh&id=41B7DFAACD0CD6E5601DC5BEF21416B033BBBAA1&thid=OIP.w9I0cJqhZecDRdQKON8qfQF5Cl&mediaurl=https%3a%2f%2fhackadaycom.files.wordpress.com%2f2017%2f06%2ftwisty-vase-automation-with-adafruit-circuit-playground-pdvpux7nefimkv-shot0001_featured.png%3fw%3d800&exph=350&expw=800&q=new+useless+machine+does+the+twist+image&simid=608011456124225611&selectedIndex=0&ajaxhist=0
+
+*5.head banging bot against keyboard:-https://www.bing.com/images/search?view=detailV2&ccid=nMJx8XSt&id=7DE9DC3A09689075E6CD107228C19926866C9E8F&thid=OIP.nMJx8XStiJtv6zqnl1DwjwHaEZ&mediaurl=https%3a%2f%2fi.pinimg.com%2f736x%2f08%2f94%2f82%2f089482dfd85e0638ac07828cc973e9dd--a-robot-help-me.jpg&exph=437&expw=736&q=i+am+arobot+to+help+me+argue+on+internet+image&simid=608010610004656945&selectedIndex=1&ajaxhist=0
+
+*6.catapault get rid of projectiles:https://www.bing.com/images/search?view=detailV2&ccid=ncofVYKB&id=EC762D3ADEA49D4B45512E0F2DED11AACE88A0E7&thid=OIP.ncofVYKBSg2KLQuFqbIIGwHaGL&mediaurl=https%3a%2f%2fcdn.instructables.com%2fFDK%2fEG5L%2fIVO7WUFJ%2fFDKEG5LIVO7WUFJ.RECT2100.jpg&exph=1523&expw=1826&q=uselesss+machinecatapault+gets+rid+of+projectile+image&simid=607991243981655787&selectedIndex=0&ajaxhist=0
 
 *7.DC Motor:-https://www.maxonmotor.co.uk/maxon/view/news/Why-do-DC-motors-have-brushes
 
