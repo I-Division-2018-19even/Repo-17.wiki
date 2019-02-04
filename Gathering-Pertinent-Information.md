@@ -266,8 +266,9 @@ Sl.no.|Component|Cost(Rs.)
 5|Wood board|100
 6|LED Bulbs|50
 7|Battery|400
+8|IR Sensor|60
 
-Total:- Rs.1950/-
+Total:- Rs.2010/-
 
 ## Reference
 *1.Stress Pic:- https://www.smithsonianmag.com/science-nature/what-happens-your-body-when-youre-stressed-180964357/
