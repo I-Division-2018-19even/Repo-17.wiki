@@ -13,5 +13,5 @@ There is a need for an innovative useless machine as an entertainment source in 
 
 ## User Interaction
 |Sl.no.|User Actions|System Behavior.|
-|--|--|--|--|
-|1|--|--|--|
+|--|--|--|
+|1.|--|--|
