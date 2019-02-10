@@ -19,3 +19,18 @@ There is a need for an innovative useless machine as an entertainment source in 
 |3.|Places The ball|Senses the ball,if automatic hits the ball and again repeats till process completion.If manual sends information to control which sends command to periodically blinking lights indicating position|
 |4.|Controls the ball path(Manual)|Gets the information and hits the ball accordingly.In end sends data to command control for process completion, which is indicated to user|
 |5.|Acknowledges completion, switches off/gives repetition command|Gets Data and operates accordingly|
+
+## Functional Tree
+
+## Glass box
+
+## Morphological chart
+|Sl.no.|Functions|Means 1|Means 2|Means 3|Means 4|
+|--|--|--|--|--|--|
+|1|Switch On/Off|Remote|Switch/Buttons|Auto Timer|--|
+|2|Indication (On/Off)(Manual/Automatic)|LED|Display|Voice|--|
+|3|Sensors|IR sensor|Ultrasonic|Sound Detection|--|
+|4|Control Object Movement|Buttons|Wi-fi|Bluetooth|USB Cable|
+|5|Ball Pushing|Pistons|DC Motors With Arm|Air Blower|Electromagnetic arm|
+
+
