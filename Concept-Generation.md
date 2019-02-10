@@ -14,4 +14,8 @@ There is a need for an innovative useless machine as an entertainment source in 
 ## User Interaction
 |Sl.no.|User Actions|System Behavior.|
 |--|--|--|
-|1.|--|--|
+|1.|Switches On/Off|Gets Data,Switches On/Off, Indicates the information|
+|2.|Manual/Automatic selection|Gets Data, switches to manual/automatic, indicates the choice.|
+|3.|Places The ball|Senses the ball,if automatic hits the ball and again repeats till process completion.If manual sends information to control which sends command to periodically blinking lights indicating position|
+|4.|Controls the ball path(Manual)|Gets the information and hits the ball accordingly.In end sends data to command control for process completion, which is indicated to user|
+|5.|Acknowledges completion, switches off/gives repetition command|Gets Data and operates accordingly|
