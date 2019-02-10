@@ -3,3 +3,15 @@ There is a need for an innovative useless machine as an entertainment source in 
 
 ## Black Box
 
+
+## Main Functions
+* Indication of On/Off.
+* Manual/Automatic choice.
+* Sense the ball.
+* Hitting ball mechanism.
+* Periodically blinking lights.
+
+## User Interaction
+|Sl.no.|User Actions|System Behavior.|
+|-|--|--|--|
+|1|
