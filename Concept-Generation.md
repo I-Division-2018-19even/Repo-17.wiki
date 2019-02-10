@@ -30,7 +30,7 @@ There is a need for an innovative useless machine as an entertainment source in 
 |1|Switch On/Off|Remote|Switch/Buttons|Auto Timer|--|
 |2|Indication (On/Off)(Manual/Automatic)|LED|Display|Voice|--|
 |3|Sensors|IR sensor|Ultrasonic|Sound Detection|--|
-|4|Control Object Movement|Buttons|Wi-fi|Bluetooth|USB Cable|
-|5|Ball Pushing|Pistons|DC Motors With Arm|Air Blower|Electromagnetic arm|
+|4|User Control ball movement|Buttons|Wi-fi|Bluetooth|USB Cable|
+|5|Ball hitting mechanism|Pistons|DC Motors With Arm|Air Blower|Electromagnetic arm|
 
 
