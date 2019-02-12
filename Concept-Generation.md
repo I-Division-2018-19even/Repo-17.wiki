@@ -1,5 +1,5 @@
 ## Problem Definition
-There is a need for an innovative useless machine as an entertainment source in a company workplace. The prototype mustn't do a specific job but should be efficient in relieving the stress of the employees working there. It must be safe to use and non-hazardous in nature. The prototype should be entertaining, must interact with the human body.It must be Aesthetically pleasing. It must be portable. It should not cost more than 4000 rupees . The size of the prototype should be under 2 * 2 * 2 cubic feet and the weight must not exceed 3 kgs. It should be operable by one employee at a time. The prototype should have choice on manual or automatic working and must show completion either by a buzz sound or LED blimps. It must have periodically blinking light denoting position of the ball/object. It should be able to sense the ball and hit it automatically.It should not make noise greater than 60 decibel.
+There is a need for an innovative useless machine as an entertainment source in a company workplace. The prototype mustn't do a specific job but should be efficient in relieving the stress of the employees working there. It must be safe to use and non-hazardous in nature. The prototype should be entertaining, must interact with the human body.It must be Aesthetically pleasing. It must be portable. It should not cost more than 4000 rupees . The size of the prototype should be under 2 * 2 * 2 cubic feet and the weight must not exceed 3 kgs. It should be operable by one employee at a time.It must show completion either by a buzz sound or LED blimps. It must have periodically blinking light denoting position of the ball/object. It should be able to sense the ball and hit it automatically.It should not make noise greater than 60 decibel.
 
 ## Black Box
 
@@ -27,10 +27,11 @@ There is a need for an innovative useless machine as an entertainment source in 
 ## Morphological chart
 |Sl.no.|Functions|Means 1|Means 2|Means 3|Means 4|
 |--|--|--|--|--|--|
-|1|Switch On/Off|Remote|Switch/Buttons|Auto Timer|--|
-|2|Indication (On/Off)(Manual/Automatic)|LED|Display|Voice|--|
+|1|Indication (On/Off)(Manual/Automatic)|LED|Display|Voice|--|
+|2|Type of Ball|Metal|Rubber|Plastic|--|
 |3|Sensors|IR sensor|Ultrasonic|Sound Detection|--|
-|4|User Control ball movement|Buttons|Wi-fi|Bluetooth|USB Cable|
-|5|Ball hitting mechanism|Pistons|DC Motors With Arm|Air Blower|Electromagnetic arm|
+|4|User Control ball movement|Buttons|Gyroscope Arm|Phone|USB Cable|
+|5|Ball hitting mechanism|Pistons|DC Motors With Arm|Air Blower|Spring mechanism|
+|6|Ball Stopping mechanism|Small hole|Magnets|Inclined stopper||
 
 
