@@ -23,6 +23,9 @@ There is a need for an innovative useless machine as an entertainment source in 
 ## Functional Tree
 
 ## Glass box
+![](https://user-images.githubusercontent.com/46927588/52643987-10382380-2f04-11e9-8d8b-5b31e71c361c.png)
+
+
 
 ## Morphological chart
 |Sl.no.|Functions|Means 1|Means 2|Means 3|Means 4|
@@ -30,7 +33,7 @@ There is a need for an innovative useless machine as an entertainment source in 
 |1|Indication (On/Off)(Manual/Automatic)|LED|Display|Voice|--|
 |2|Type of Ball|Metal|Rubber|Plastic|--|
 |3|Sensors|IR sensor|Ultrasonic|Sound Detection|--|
-|4|User Control ball movement|Buttons|Gyroscope Arm|Phone|USB Cable|
+|4|User Control ball movement|Buttons|Gyroscope Arm|Smartphone|USB Cable|
 |5|Ball hitting mechanism|Pistons|DC Motors With Arm|Air Blower|Spring mechanism|
 |6|Ball Stopping mechanism|Small hole|Magnets|Inclined stopper||
 
