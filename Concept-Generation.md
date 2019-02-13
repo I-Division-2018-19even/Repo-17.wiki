@@ -17,7 +17,7 @@ There is a need for an innovative useless machine as an entertainment source in 
 |--|--|--|
 |1.|Switches On/Off|Gets Data,Switches On/Off, Indicates the information|
 |2.|Places The ball|Senses the ball, sends information to Arduino which sends command to periodically blinking lights indicating position|
-|3.|Controls the ball path(Manual)|Gets the information and hits the ball accordingly.In end sends data to command control for process completion, which is indicated to user|
+|3.|Controls the ball path|Gets the information and hits the ball accordingly.In end sends data to command control for process completion, which is indicated to user|
 |4.|Acknowledges completion, switches off/gives repetition command|Gets Data and operates accordingly|
 
 ## Functional Tree
