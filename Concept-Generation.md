@@ -42,7 +42,6 @@ There is a need for an innovative useless machine as an entertainment source in 
 ### concept 1
 
 ![img_20190213_013049](https://user-images.githubusercontent.com/46934864/52665776-7045be80-2f32-11e9-9b5f-8a00cf267da0.jpg)
-Sensor used IR sensor.
 Casing is Open Box.
 
 ### concept 2
