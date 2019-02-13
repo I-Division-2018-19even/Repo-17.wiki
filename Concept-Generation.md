@@ -22,7 +22,7 @@ There is a need for an innovative useless machine as an entertainment source in 
 
 ## Functional Tree
 
-![](https://user-images.githubusercontent.com/39514838/52683453-e107cd80-2f68-11e9-9613-a29405e711c6.png)
+![](https://user-images.githubusercontent.com/39514838/52685298-465ebd00-2f6f-11e9-82da-2399c8a23005.png)
 
 ## Glass box
 ![screenshot 120](https://user-images.githubusercontent.com/46927588/52684947-f16e7700-2f6d-11e9-9ea3-c8200da5b519.png)
