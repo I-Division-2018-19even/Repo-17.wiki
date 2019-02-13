@@ -41,24 +41,24 @@ There is a need for an innovative useless machine as an entertainment source in 
 |6|Ball Stopping mechanism|Small hole|Magnets|Inclined stopper||
 
 ## Conceptual Designs
-### concept 1
+### Concept 1
 
 ![img_20190213_013049](https://user-images.githubusercontent.com/46934864/52665776-7045be80-2f32-11e9-9b5f-8a00cf267da0.jpg)
 **Casing is Open Box.**
 
-### concept 2
+### Concept 2
 
 ![img_20190213_012955](https://user-images.githubusercontent.com/46934864/52665546-e39b0080-2f31-11e9-8bd1-a0a248a09fe0.jpg)
-**Sensor used is Ultrasonic**
+**Sensor used is Ultrasonic.**
 **Casing is Closed box.**
 
-### concept 3
+### Concept 3
 
 ![img_20190213_014807](https://user-images.githubusercontent.com/46934864/52665812-8eabba00-2f32-11e9-9475-f7348ef2a8ac.jpg)
 **Sensor used is IR Sensor.**
 **Casing used is transparent PVC pipes.**
 
-### concept 4
+### Concept 4
 
 ![](https://user-images.githubusercontent.com/39514838/52684406-28438d80-2f6c-11e9-9639-1b3f2f315e89.jpg)
 **Sensor Used IR Sensor.**
