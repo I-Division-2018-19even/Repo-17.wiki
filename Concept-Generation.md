@@ -26,7 +26,8 @@ There is a need for an innovative useless machine as an entertainment source in 
 
 ## Glass box
 
-![screenshot 112](https://user-images.githubusercontent.com/46929977/52684128-1dd4c400-2f6b-11e9-8a5c-16255919e893.png)
+![screenshot 118](https://user-images.githubusercontent.com/46927588/52684858-a81e2780-2f6d-11e9-9ec4-4a6445c65413.png)
+
 
 
 
