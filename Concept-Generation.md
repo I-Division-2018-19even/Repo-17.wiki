@@ -21,10 +21,13 @@ There is a need for an innovative useless machine as an entertainment source in 
 |4.|Acknowledges completion, switches off/gives repetition command|Gets Data and operates accordingly|
 
 ## Functional Tree
+
 ![](https://user-images.githubusercontent.com/39514838/52683453-e107cd80-2f68-11e9-9613-a29405e711c6.png)
 
 ## Glass box
-![](https://user-images.githubusercontent.com/46927588/52643987-10382380-2f04-11e9-8d8b-5b31e71c361c.png)
+
+![screenshot 112](https://user-images.githubusercontent.com/46929977/52684128-1dd4c400-2f6b-11e9-8a5c-16255919e893.png)
+
 
 
 
