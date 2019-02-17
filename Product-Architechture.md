@@ -14,10 +14,10 @@
 
 ||Sub System 2|Sub System 3|Sub System 4|
 |--|--|--|--|
-|Energy Interaction|--|--|--|
-|Data Interaction|--|--|--|
-|Material Interaction|--|--|--|
-|Spacial Interaction|--|--|--|
+|Energy Interaction|1|0|0|
+|Data Interaction|1|0|0|
+|Material Interaction|0|0|0|
+|Spacial Interaction|0|1|0|
 
 **Explanation**
 
@@ -25,10 +25,10 @@
 
 ||Sub System 1|Sub System 3|Sub System 4|
 |--|--|--|--|
-|Energy Interaction|--|--|--|
-|Data Interaction|--|--|--|
-|Material Interaction|--|--|--|
-|Spacial Interaction|--|--|--|
+|Energy Interaction|1|0|0|
+|Data Interaction|1|1|0|
+|Material Interaction|0|0|0|
+|Spacial Interaction|0|1|0|
 
 **Explanation**
 
@@ -36,10 +36,10 @@
 
 ||Sub System 1|Sub System 2|Sub System 4|
 |--|--|--|--|
-|Energy Interaction|--|--|--|
-|Data Interaction|--|--|--|
-|Material Interaction|--|--|--|
-|Spacial Interaction|--|--|--|
+|Energy Interaction|0|1|0|
+|Data Interaction|0|1|1|
+|Material Interaction|0|0|1|
+|Spacial Interaction|1|1|1|
 
 **Explanation**
 
@@ -47,10 +47,10 @@
 
 |-|Sub System 1|Sub System 2|Sub System 3|
 |--|--|--|--|
-|Energy Interaction|--|--|--|
-|Data Interaction|--|--|--|
-|Material Interaction|--|--|--|
-|Spacial Interaction|--|--|--|
+|Energy Interaction|0|0|0|
+|Data Interaction|0|1|1|
+|Material Interaction|0|0|1|
+|Spacial Interaction|0|0|1|
 
 **Explanation**
 
