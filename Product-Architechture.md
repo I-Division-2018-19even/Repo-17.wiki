@@ -1,3 +1,11 @@
+## weightage of objectives
+|Objective|Weightage|
+|--|--|
+|Safety|10|
+|Entertaining|9|
+|Interactive|7|
+|Aesthatically Pleasing|5|
+|Portability|3|
 ## Glass Box With Sub Systems
 
 
