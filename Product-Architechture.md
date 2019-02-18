@@ -4,7 +4,7 @@
 |Safety|10|
 |Entertaining|9|
 |Interactive|7|
-|Aesthetically Pleasing|5|
+|Aesthetically Pleasing|4|
 |Portability|3|
 ## Glass Box With Sub Systems
 
@@ -13,9 +13,9 @@
 |Sl.no.|Sub Systems|
 |--|--|
 |1|Input Module|
-|2|Maze control unit|
-|3|Indication Module|
-|4|Control Module|
+|2|Interpreting module|
+|3|Maze control unit|
+|4|Indication Module|
 
 ## Relations between the sub systems
 ### **Sub System 1**
@@ -28,17 +28,29 @@
 |Spacial Interaction|0|1|0|
 
 **Explanation**
-
+Electrical energy flows between input module to interpreting module.
+Flow of Data to control the motion of maze flows from input module to interpreting module.
+safe movement should be kept in point while giving input to the machine.
+No other modules or units are having any interaction with input unit.
+ 
 ### **Sub System 2**
 
 ||Sub System 1|Sub System 3|Sub System 4|
 |--|--|--|--|
-|Energy Interaction|1|0|0|
+|Energy Interaction|1|1|0|
 |Data Interaction|1|1|0|
-|Material Interaction|0|0|0|
+|Material Interaction|0|1|1|
 |Spacial Interaction|0|1|0|
 
 **Explanation**
+Electrical energy flows between input module to interpreting module.
+Electrical energy converts to mechanical energy from interpreting module to maze control unit for the movement of moving maze and rotating object.
+Flow of Data to control the motion of maze flows from input module to interpreting module.
+Flow of Data to control the motion of maze flows from input module to Maze control unit.
+Material interaction i.e. placing the ball and moving the ball is involved between interpreting module to Maze control unit.
+Flow of Data to control the motion of maze flows from interpreting module to maze control unit.
+No other modules or units are having any interaction with interpreting unit.
+
 
 ### **Sub System 3**
 
