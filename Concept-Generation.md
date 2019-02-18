@@ -42,8 +42,7 @@ There is a need for an innovative useless machine as an entertainment source in 
 
 ## Conceptual Designs
 ### Concept 1
-
-![](https://user-images.githubusercontent.com/46932836/52931670-3120ce80-3373-11e9-8e82-f884e1f7755b.png)
+![](https://user-images.githubusercontent.com/46932836/52932994-c625c680-3377-11e9-8e76-2f3fd6d92156.jpg)
 
 
 ### Concept 2
@@ -52,10 +51,12 @@ There is a need for an innovative useless machine as an entertainment source in 
 
 
 ### Concept 3
-
-![](https://user-images.githubusercontent.com/46932836/52931731-7218e300-3373-11e9-92ae-b64a7b65af45.png)
+![](https://user-images.githubusercontent.com/46932836/52931670-3120ce80-3373-11e9-8e82-f884e1f7755b.png)
 
 
 ### Concept 4
 
-![](https://user-images.githubusercontent.com/46932836/52932994-c625c680-3377-11e9-8e76-2f3fd6d92156.jpg)
+![](https://user-images.githubusercontent.com/46932836/52931731-7218e300-3373-11e9-92ae-b64a7b65af45.png)
+
+
+
