@@ -74,6 +74,9 @@
 |3|Maze control unit|
 |4|Indication Module|
 
+## Functional Tree Vs Component hierarchy
+![](https://user-images.githubusercontent.com/46927588/52934175-aa242400-337b-11e9-96d6-430e48f795a8.png)
+
 ## Relations between the sub systems
 ### **Sub System 1**
 
