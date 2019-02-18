@@ -72,9 +72,8 @@
 |Sl.no.|Sub Systems|
 |--|--|
 |1|Input Module|
-|2|Interpreting module|
-|3|Maze control unit|
-|4|Indication Module|
+|2|Maze control unit|
+|3|Indication Module|
 
 ## Functional Tree Vs Component hierarchy
 ![jeuifohweuifhewouifhaewiuhfoiseuifp](https://user-images.githubusercontent.com/46929977/52945000-c2ee0300-3396-11e9-8007-ec969d476865.png)
