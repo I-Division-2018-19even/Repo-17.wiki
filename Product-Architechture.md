@@ -1,5 +1,5 @@
-## Weight-age of objectives
-|Objective|Weight-age|
+## Weightage of objectives
+|Objective|Weightage|
 |--|--|
 |Safety|10|
 |Entertaining|8|
