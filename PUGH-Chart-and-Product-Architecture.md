@@ -15,9 +15,9 @@
 |Interactive|7|+|Datum|+|-|
 |Aesthetically Pleasing|4|+|Datum|++|++|
 |Portability|3|-|Datum|+|+|
-|+Score||29|0|38|21|
+|+Score||21|0|38|21|
 |-Score||3|0|0|15|
-|Total||26|0|38|6|
+|Total||18|0|38|6|
 
 ## Justification
 ### Design no.:- 1
