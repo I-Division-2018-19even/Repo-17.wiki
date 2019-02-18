@@ -73,98 +73,58 @@
 |--|--|
 |1|Input Module|
 |2|Maze control unit|
-|3|Indication Module|
+|3|Indication and Sensing Module|
 
 ## Functional Tree Vs Component hierarchy
-![untitled diagram 1](https://user-images.githubusercontent.com/46927588/52948817-87583680-33a0-11e9-82a2-2386dfdb51df.jpg)
-
+![jeuifohweuifhewouifhaewiuhfoiseuifp](https://user-images.githubusercontent.com/46929977/52945000-c2ee0300-3396-11e9-8007-ec969d476865.png)
 
 ## Relations between the sub systems
 ### **Sub System 1**
 
 ||Sub System 2|Sub System 3|
-|--|--|--|--|
-|Energy Interaction|0|0|
-|Data Interaction|1|1|
+|--|--|--|
+|Energy Interaction|1|0|
+|Data Interaction|1|0|
 |Material Interaction|0|0|
 |Spacial Interaction|1|0|
 
 **Explanation**
-
-* There is transfer of data from
+* Electrical energy is transformed to mechanical energy from Input module to maze control unit.
+* There is transfer of data from Input module to Maze control unit.
+* The input module is held in place by Maze control unit.
  
+
 ### **Sub System 2**
 
-||Sub System 1|Sub System 3|Sub System 4|
-|--|--|--|--|
-|Energy Interaction|1|1|0|
-|Data Interaction|1|1|0|
-|Material Interaction|0|1|1|
-|Spacial Interaction|0|1|0|
+||Sub System 1|Sub System 3|
+|--|--|--|
+|Energy Interaction|1|0|
+|Data Interaction|1|0|
+|Material Interaction|0|1|
+|Spacial Interaction|1|1|
+
 
 **Explanation**
+* Electrical energy is transformed to mechanical energy from Input module to maze control unit.
+* Input module sends data as to how to move the maze.
+* The moving object is delivered from maze control unit to sensing and indication module.
+* Maze control unit houses all the remaining subsystems.
 
-*Electrical energy flows between input module to interpreting module.
-
-*Electrical energy converts to mechanical energy from interpreting module to maze control unit for the movement of moving maze and rotating object.
-
-*Flow of Data that flows from input module to interpreting module.
-
-*Flow of Data to control the motion of maze flows from interpreting module to Maze control unit.
-
-*Material interaction i.e. placing the ball and moving the ball is involved between interpreting module to Maze control unit.
-
-*Support should be strong and flexible to move the maze after interpreting.
-
-*No other modules or units are having any interaction with interpreting unit.
 
 
 ### **Sub System 3**
 
-||Sub System 1|Sub System 2|Sub System 4|
-|--|--|--|--|
-|Energy Interaction|0|1|0|
-|Data Interaction|0|1|1|
-|Material Interaction|0|0|1|
-|Spacial Interaction|1|1|1|
+||Sub System 1|Sub System 2|
+|--|--|--|
+|Energy Interaction|0|0|
+|Data Interaction|0|0|
+|Material Interaction|0|1|
+|Spacial Interaction|0|1|
 
 **Explanation**
 
-*Electrical energy converts to mechanical energy from interpreting module to maze control unit for the movement of moving maze and rotating object.
-
-*Flow of Data to control the motion of maze flows from interpreting module to maze control unit.
-
-*Flow of data from interpreting the module to indication module to sense and indicate process completion.
-
-*Material interaction i.e. moving the ball is involved between interpreting module to indication module.
-
-*safe movement should be kept in point while giving input to the machine.
-
-*Support should be strong and flexible to move the maze after interpreting.
-
-*Support should be feasible to sense and indicate the rotating object by holding it.
-
-
-### **Sub System 4**
-
-|-|Sub System 1|Sub System 2|Sub System 3|
-|--|--|--|--|
-|Energy Interaction|0|1|0|
-|Data Interaction|0|1|1|
-|Material Interaction|0|0|1|
-|Spacial Interaction|0|0|1|
-
-**Explanation**
-
-*Electrical energy will flow from interpreting module to indication module for indication.
-
-*Flow of Data to control the motion of maze flows from interpreting module to maze control unit.
-
-*Flow of data from interpreting the module to indication module to sense and indicate process completion.
-
-*Rotating object will move from maze controlling unit to indication unit for process completion.
-
-*Support should be feasible to sense and indicate the rotating object by holding it.
+* Indication and sensing module receives the moving object from maze control unit.
+* Indication and sensing module is placed inside the maze and control unit.
 
 
  
