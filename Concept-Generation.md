@@ -43,27 +43,19 @@ There is a need for an innovative useless machine as an entertainment source in 
 ## Conceptual Designs
 ### Concept 1
 
-![img_20190213_013049](https://user-images.githubusercontent.com/46934864/52665776-7045be80-2f32-11e9-9b5f-8a00cf267da0.jpg)
-**Casing is Open Box.**
+![](https://user-images.githubusercontent.com/46932836/52931670-3120ce80-3373-11e9-8e82-f884e1f7755b.png)
+
 
 ### Concept 2
 
-![img_20190213_012955](https://user-images.githubusercontent.com/46934864/52665546-e39b0080-2f31-11e9-8bd1-a0a248a09fe0.jpg)
-**Sensor used is Ultrasonic.**
+![](https://user-images.githubusercontent.com/46932836/52931711-57df0500-3373-11e9-91e3-77815f5c8cbd.png)
 
-**Casing is Closed box.**
 
 ### Concept 3
 
-![img_20190213_014807](https://user-images.githubusercontent.com/46934864/52665812-8eabba00-2f32-11e9-9475-f7348ef2a8ac.jpg)
-**Sensor used is IR Sensor.**
+![](https://user-images.githubusercontent.com/46932836/52931731-7218e300-3373-11e9-92ae-b64a7b65af45.png)
 
-**Casing used is transparent PVC pipes.**
 
 ### Concept 4
 
-![](https://user-images.githubusercontent.com/39514838/52684406-28438d80-2f6c-11e9-9639-1b3f2f315e89.jpg)
-**Sensor Used IR Sensor.**
-
-**Casing used Open Box.**
-
+![](https://user-images.githubusercontent.com/46932836/52931761-8ceb5780-3373-11e9-90cb-9f2821f58ea7.jpg)
