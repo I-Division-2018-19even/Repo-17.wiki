@@ -1,4 +1,4 @@
-## Weight age of objectives
+## Weight-age of objectives
 |Objective|Weight-age|
 |--|--|
 |Safety|10|
