@@ -76,7 +76,8 @@
 |3|Indication Module|
 
 ## Functional Tree Vs Component hierarchy
-![jeuifohweuifhewouifhaewiuhfoiseuifp](https://user-images.githubusercontent.com/46929977/52945000-c2ee0300-3396-11e9-8007-ec969d476865.png)
+![untitled diagram 1](https://user-images.githubusercontent.com/46927588/52948817-87583680-33a0-11e9-82a2-2386dfdb51df.jpg)
+
 
 ## Relations between the sub systems
 ### **Sub System 1**
