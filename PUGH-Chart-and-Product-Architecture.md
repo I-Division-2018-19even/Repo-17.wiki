@@ -10,11 +10,11 @@
 ## PUGH Chart
 |Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 |---|---|---|---|--|--|
-|Safety|10|+|0|++|+|
-|Entertaining|8|0|0|0|-|
-|Interactive|7|+|0|+|-|
-|Aesthetically Pleasing|4|+|0|++|++|
-|Portability|3|-|0|+|+|
+|Safety|10|+|Datum|++|+|
+|Entertaining|8|0|Datum|0|-|
+|Interactive|7|+|Datum|+|-|
+|Aesthetically Pleasing|4|+|Datum|++|++|
+|Portability|3|-|Datum|+|+|
 |+Score||29|0|38|21|
 |-Score||3|0|0|15|
 |Total||26|0|38|6|
