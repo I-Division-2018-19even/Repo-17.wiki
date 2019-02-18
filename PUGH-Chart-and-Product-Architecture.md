@@ -81,22 +81,16 @@
 ## Relations between the sub systems
 ### **Sub System 1**
 
-||Sub System 2|Sub System 3|Sub System 4|
+||Sub System 2|Sub System 3|
 |--|--|--|--|
-|Energy Interaction|1|0|0|
-|Data Interaction|1|0|0|
-|Material Interaction|0|0|0|
-|Spacial Interaction|0|1|0|
+|Energy Interaction|0|0|
+|Data Interaction|1|1|
+|Material Interaction|0|0|
+|Spacial Interaction|1|0|
 
 **Explanation**
 
-*Electrical energy flows between input module to interpreting module.
-
-*Flow of Data  from input module to interpreting module.
-
-*safe movement should be kept in point while giving input to the machine.
-
-*No other modules or units are having any interaction with input unit.
+* There is transfer of data from
  
 ### **Sub System 2**
 
