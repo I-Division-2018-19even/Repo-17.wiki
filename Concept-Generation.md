@@ -58,4 +58,4 @@ There is a need for an innovative useless machine as an entertainment source in 
 
 ### Concept 4
 
-![](https://user-images.githubusercontent.com/46932836/52931761-8ceb5780-3373-11e9-90cb-9f2821f58ea7.jpg)
+![](https://user-images.githubusercontent.com/46932836/52932994-c625c680-3377-11e9-8e76-2f3fd6d92156.jpg)
