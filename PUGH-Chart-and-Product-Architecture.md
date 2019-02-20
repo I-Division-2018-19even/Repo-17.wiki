@@ -65,7 +65,7 @@
 
 
 ## Glass Box With Sub Systems
-![screenshot 125](https://user-images.githubusercontent.com/46927588/52931564-dbe4bd00-3372-11e9-85b6-041c52536ac1.png)
+![finale gboxxx](https://user-images.githubusercontent.com/46927588/53064264-33a73380-34ed-11e9-8250-8539b40f6e2f.png)
 
 
 ## Identified Subsystems
@@ -76,7 +76,8 @@
 |3|Indication and Sensing Module|
 
 ## Functional Tree Vs Component hierarchy
-![jeuifohweuifhewouifhaewiuhfoiseuifp](https://user-images.githubusercontent.com/46929977/52945000-c2ee0300-3396-11e9-8007-ec969d476865.png)
+![untitled diagram 1 1 1](https://user-images.githubusercontent.com/46927588/53064308-56394c80-34ed-11e9-9832-d8d8c83082a6.png)
+
 
 ## Relations between the sub systems
 ### **Sub System 1**
@@ -90,8 +91,9 @@
 
 **Explanation**
 * Electrical energy is transformed to mechanical energy from Input module to maze control unit.
-* There is transfer of data from Input module to Maze control unit.
+* There is transfer of data from Input module to Maze control unit to control the maze.
 * The input module is held in place by Maze control unit.
+
  
 
 ### **Sub System 2**
