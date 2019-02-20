@@ -66,7 +66,7 @@
 
 ## Glass Box With Sub Systems
 
-![screenshot 137](https://user-images.githubusercontent.com/46927588/53064664-a8c73880-34ee-11e9-86ec-23076b7e0d68.png)
+![gbox finale](https://user-images.githubusercontent.com/46927588/53087155-7fc59880-352c-11e9-9b85-f23fc4cbf618.png)
 
 
 
@@ -78,7 +78,7 @@
 |3|Sensing and Actuation Module|
 
 ## Functional Tree Vs Component hierarchy
-![untitled diagram 1 1 2](https://user-images.githubusercontent.com/46927588/53064867-589ca600-34ef-11e9-965c-8b7ea2c2fec7.png)
+![component](https://user-images.githubusercontent.com/46927588/53087161-80f6c580-352c-11e9-9ada-d0b65daf10d6.png)
 
 
 ## Relations between the sub systems
