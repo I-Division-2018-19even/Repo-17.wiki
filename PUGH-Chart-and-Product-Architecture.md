@@ -65,7 +65,9 @@
 
 
 ## Glass Box With Sub Systems
-![finale gboxxx](https://user-images.githubusercontent.com/46927588/53064264-33a73380-34ed-11e9-8250-8539b40f6e2f.png)
+
+![screenshot 137](https://user-images.githubusercontent.com/46927588/53064664-a8c73880-34ee-11e9-86ec-23076b7e0d68.png)
+
 
 
 ## Identified Subsystems
@@ -76,7 +78,7 @@
 |3|Indication and Sensing Module|
 
 ## Functional Tree Vs Component hierarchy
-![untitled diagram 1 1 1](https://user-images.githubusercontent.com/46927588/53064308-56394c80-34ed-11e9-9832-d8d8c83082a6.png)
+![untitled diagram 1 1 2](https://user-images.githubusercontent.com/46927588/53064867-589ca600-34ef-11e9-965c-8b7ea2c2fec7.png)
 
 
 ## Relations between the sub systems
