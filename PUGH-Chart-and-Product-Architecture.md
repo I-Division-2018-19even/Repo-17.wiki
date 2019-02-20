@@ -126,7 +126,7 @@
 |Spacial Interaction|0|1|
 
 **Explanation**
-
+* rotating object will move from subsystem 2 to 3
 * Indication and sensing module receives the moving object from maze control unit.
 * Indication and sensing module is placed inside the maze and control unit.
 
