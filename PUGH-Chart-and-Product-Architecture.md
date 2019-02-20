@@ -73,9 +73,9 @@
 ## Identified Subsystems
 |Sl.no.|Sub Systems|
 |--|--|
-|1|Input Module|
-|2|Maze control unit|
-|3|Indication and Sensing Module|
+|1|Input/Output Module|
+|2|Maze shifting unit|
+|3|Sensing and Actuation Module|
 
 ## Functional Tree Vs Component hierarchy
 ![untitled diagram 1 1 2](https://user-images.githubusercontent.com/46927588/53064867-589ca600-34ef-11e9-965c-8b7ea2c2fec7.png)
@@ -87,7 +87,7 @@
 ||Sub System 2|Sub System 3|
 |--|--|--|
 |Energy Interaction|1|0|
-|Data Interaction|1|0|
+|Data Interaction|0|1|
 |Material Interaction|0|0|
 |Spacial Interaction|1|0|
 
@@ -103,7 +103,7 @@
 ||Sub System 1|Sub System 3|
 |--|--|--|
 |Energy Interaction|1|0|
-|Data Interaction|1|0|
+|Data Interaction|1|1|
 |Material Interaction|0|1|
 |Spacial Interaction|1|1|
 
@@ -121,7 +121,7 @@
 ||Sub System 1|Sub System 2|
 |--|--|--|
 |Energy Interaction|0|0|
-|Data Interaction|0|0|
+|Data Interaction|0|1|
 |Material Interaction|0|1|
 |Spacial Interaction|0|1|
 
