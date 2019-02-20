@@ -41,14 +41,11 @@
 |Material Interaction|0|1|
 |Spacial Interaction|1|1|
 
-
 **Explanation**
 * Electrical energy is transformed to mechanical energy from Input module to maze control unit.
-* Input module sends data as to how to move the maze.
 * The moving object is delivered from maze control unit to sensing and indication module.
 * Maze control unit houses all the remaining subsystems.
-
-
+* Maze will move back and forth using controller from the input.
 
 ### **Sub System 3**
 
@@ -60,6 +57,6 @@
 |Spacial Interaction|0|1|
 
 **Explanation**
-* rotating object will move from subsystem 2 to 3
+* rotating object will move from maze control unit to the win hole.
 * Indication and sensing module receives the moving object from maze control unit.
 * Indication and sensing module is placed inside the maze and control unit.
