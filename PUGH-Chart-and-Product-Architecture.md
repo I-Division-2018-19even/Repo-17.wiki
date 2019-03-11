@@ -61,7 +61,6 @@
 |Portability|3|Since the end result has all mechanism contained and all parts are stable it is easily portable|
 
 ## Selected design
-![IMG_20190311_142229](https://user-images.githubusercontent.com/46929977/54111383-bbf06880-4409-11e9-9c30-150c60a0c322.jpg)
-
+![IMG_20190311_142229](https://user-images.githubusercontent.com/46929977/54112132-80ef3480-440b-11e9-8d85-f4c50cedf4d7.jpg)
 
  
