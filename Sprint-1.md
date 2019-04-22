@@ -31,6 +31,7 @@
 
 
 Functionality Test
+
 |Functions|Planned Inputs|Test Procedure|Expected Outputs|Actual Outputs after Testing|Pass/Fail|
 |--|--|--|--|--|--|
 |1.Holds Motor|Weight and force|Applying the amount of force that would have been applied by motor|The structure must be stable|The structure is stable|Pass|
