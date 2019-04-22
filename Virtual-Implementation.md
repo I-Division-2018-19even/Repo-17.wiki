@@ -1,5 +1,6 @@
 # SUBSYSTEM 1
 ## Circuit Diagram
+![Screenshot (78)](https://user-images.githubusercontent.com/39514838/56488646-9b352b80-64fc-11e9-887e-84c38f857f51.png)
 
 ## Flow Chart
 ![WhatsApp Image 2019-03-09 at 5 29 21 PM(2)](https://user-images.githubusercontent.com/46927588/56466290-5db59d00-642d-11e9-9352-d8ce0b57218c.jpeg)
