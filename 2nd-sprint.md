@@ -27,5 +27,13 @@
 * Maze will move back and forth using controller from the input.
 *Ball is transferred from 
 
+Functionality Test
+
+|Functions|Planned Inputs|Test Procedure|Expected Outputs|Actual Outputs after Testing|Pass/Fail|
+|--|--|--|--|--|--|
+|1.Switches On/Off|On/Off switch as Input|Switching the On/Off switch several times ad checking for any errors|The switch must not malfunction and work properly.|The structure is functional|Pass|
+|2.Senses The Ball|Ball|Sending the ball through the IR sensor many times and noting down the results from IR sensor Outputs|The sensor must always detect the ball|The ball is always detected and IR works good|Pass|
+|3.Activated buzzer after sensing Ball|Input from Arduino after sensing Buzzer|Sending multiple time the input to buzzer to be activated|The Buzz must always work|The buzzer worked everytime the ball crossed the end|Pass|
+
 
 
