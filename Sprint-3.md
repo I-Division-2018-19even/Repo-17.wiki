@@ -1,8 +1,8 @@
 ## Fabrication Plan
 |Part|Off-the shelf part or hand made|Type of material|Fabrication Process if needed|Approximate time needed|
 |--|--|--|--|--|
-|30 Rpm DC motors|off shelf|-|-|-|
-|L289 Driver|Off the shelf|-|-|-|
+|10 Rpm DC motors|off shelf|-|-|-|
+|4 Channel Relay|Off the shelf|-|-|-|
 |Metal Wires|Hand made|Lead/steel|Cut and reshape|20 mins|
 
 
