@@ -1,0 +1,5 @@
+The problem identified was to design an innovative useless machine which can be used as a stress reliever and also as an entertainment source to be used in a company workplace. 
+
+A useless machine is a device which has a function but no direct purpose. It may be intended to make a philosophical point, as an amusing engineering hack, or as an intellectual joke. The most well-known "useless machines" are those inspired by Marvin Minsky's design, in which the device's sole function is to switch itself off by operating its own off switch and is known as the leave me alone box.Taking inspiration from this leave me alone box,we have built our machine which we have named as the **Maze Craze**. 
+
+Since, our machine should be entertaining without any purpose at same time.And since most studies, surveys and general research have concluded that gaming is great to help you get rid of stress, but only when you play single player games. That’s why we have made a maze gaming machine only for one player at a time.The object of the game is for the player to find their way out of a challenging maze to put the ball in the hole.
