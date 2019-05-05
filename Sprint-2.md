@@ -5,10 +5,10 @@
 |--|--|--|--|--|
 |1 inch Pipe|Hand Made|Plastic|To be cut|30 mins|
 |Bottles|Hand made|Plastic|To be cut and Funnel and Cup|60 mins|
-|switch|ready made|plastic|-|-|
-|LED|ready made|-|-|-|
-|IR sensor|ready made|-|-|-|
-|buzzer|ready made|-|-|-|
+|Switch|Ready made|plastic|-|-|
+|LED|Ready made|-|-|-|
+|IR sensor|Ready made|-|-|-|
+|Buzzer|Ready made|-|-|-|
 
 
 ## **input/output module**
