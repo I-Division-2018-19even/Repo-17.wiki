@@ -32,11 +32,11 @@ There is a need for an innovative useless machine as an entertainment source in 
 |10.|How many employees should be able to use the prototype at a time? | One Employee at a time.|Constraint|
 |11.|How time is allotted for building the prototype?| 3 Months|Constraint|
 |12.|Max noise the machine can make?| Shouldn't cross 60 decibel|Constraint|
-|13.|  Should the machine show the process completion?| It must indicate or at least give a buzz sound.|Function | 
-|14.| Should it show the amount of time operated | Yes, it would be good. | Function |
-|15.| Should it be manual or automated? | It must be selective.  | Function |
-|16.|Should it denote the amount of process of completion?|Yes |Function|
-|17.| Should it be able to sense the ball?|Yes|Function|
+|13.|Should the machine show the process completion?| It must indicate or at least give a buzz sound.|Function | 
+|14.|Should it have an easy Ball retrieval system? | Yes.| Function |
+|15.|How should the Ball be controlled?|By tilting the maze.|Function|
+|16.|Should it be able to sense the ball?|Yes|Function|
+|17.|Should it have hole selection?|Yes|Function|
 
 
 Following was the information obtained through basic research and customer interaction.
@@ -96,7 +96,8 @@ There is a need for an innovative useless machine as an entertainment source in 
 2. It should give a choice for hole .
 3. It should have a ball retrieval mechanism.
 4. It should be able to tilt the maze.
+5. It must be able to sense the ball.
 
    
 ## *Problem Definition version 1.3
-There is a need for an innovative useless machine as an entertainment source in a company workplace. The prototype mustn't do a specific job but should be efficient in relieving the stress of the employees working there. It must be safe to use and non-hazardous in nature. The prototype should be entertaining, must interact with the human body.It must be Aesthetically pleasing. It must be portable. It should not cost more than 4000 rupees . The size of the prototype should be under 2 * 2 * 2 cubic feet and the weight must not exceed 3 Kgs. It should be operable by one employee at a time. The prototype should have choice on selecting the hole and must show completion either by a buzz sound or LED blimps. It should be able to sense the ball and tilt the maze.It should not make noise greater than 60 decibel.It should have a ball retrieval mechanism.
+There is a need for an innovative useless machine as an entertainment source in a company workplace. The prototype mustn't do a specific job but should be efficient in relieving the stress of the employees working there. It must be safe to use and non-hazardous in nature. The prototype should be entertaining, must interact with the human body.It must be Aesthetically pleasing. It must be portable. It should not cost more than 4000 rupees . The size of the prototype should be under 2 * 2 * 2 cubic feet and the weight must not exceed 3 Kgs. It should be operable by one employee at a time. The prototype should have choice on selecting the hole and must show completion either by a buzz sound or LED blimps. It should be able to sense the ball and tilt the maze.It should not make noise greater than 60 decibel.It should have a ball retrieval mechanism and be able to sense the ball.
