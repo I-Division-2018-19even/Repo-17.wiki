@@ -39,8 +39,10 @@ Functionality Test
 
 ## Photo
 Motor Housing
+
 ![WhatsApp Image 2019-05-06 at 2 38 25 PM](https://user-images.githubusercontent.com/46927588/57216186-c9426180-700c-11e9-8ffa-f1670950c8ab.jpeg)
 
 Maze
+
 ![WhatsApp Image 2019-05-06 at 2 44 53 PM](https://user-images.githubusercontent.com/46927588/57216507-a2385f80-700d-11e9-9749-09ce5ed99c40.jpeg)
 
