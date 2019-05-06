@@ -26,3 +26,9 @@
 |--|--|--|--|--|--|
 |1.Proper Input from Joystick|Movement of joystick|Moving the joystick many times and checking the outputs|The joystick must give appropriate output for the movement of the joystick|Joystick is functional|Pass|
 |2.Joystick output Controls Motors|Input from Joystick|Giving Multiple Inputs from joystick and checking activation of motors|The Motors Must be activated when input form joystick is given|Motors are functional and activated when joystick gives input|Pass|
+
+## FINAL PROJECT PHOTO
+
+![WhatsApp Image 2019-05-06 at 2 39 13 PM](https://user-images.githubusercontent.com/46927588/57216363-4b328a80-700d-11e9-9558-99d92b69ac06.jpeg)
+
+![WhatsApp Image 2019-05-06 at 2 43 17 PM](https://user-images.githubusercontent.com/46927588/57216384-5b4a6a00-700d-11e9-9cfb-0828764fea23.jpeg)
