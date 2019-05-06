@@ -14,5 +14,5 @@
 Without Box
 ![Screenshot (10)](https://user-images.githubusercontent.com/46927588/57215832-b1b6a900-700b-11e9-8d28-1e9a815a8d0c.png)
 
-With Box
+Box
 ![Screenshot (11)](https://user-images.githubusercontent.com/46927588/57215865-d01ca480-700b-11e9-82cd-7bcafd2d2754.png)
