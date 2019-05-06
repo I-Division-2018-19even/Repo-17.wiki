@@ -23,6 +23,8 @@
 ![Screenshot (8)](https://user-images.githubusercontent.com/46927588/57193668-55944c00-6f5b-11e9-98d1-3388e26aa1ca.png)
 
 ## 3D Model
+![Screenshot (10)](https://user-images.githubusercontent.com/46927588/57215832-b1b6a900-700b-11e9-8d28-1e9a815a8d0c.png)
+
 
 
 
