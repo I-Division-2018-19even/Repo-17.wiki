@@ -36,3 +36,6 @@ Functionality Test
 |--|--|--|--|--|--|
 |1.Holds Motor|Weight and force|Applying the amount of force that would have been applied by motor|The structure must be stable|The structure is stable|Pass|
 |2.Holds Maze|Weight and force|Applying the amount of force that would have been applied by motor|The structure must be stable|The structure is stable|Pass|
+
+## Photo
+![WhatsApp Image 2019-05-06 at 2 38 25 PM](https://user-images.githubusercontent.com/46927588/57216186-c9426180-700c-11e9-8ffa-f1670950c8ab.jpeg)
